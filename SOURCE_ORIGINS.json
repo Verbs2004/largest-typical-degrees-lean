@@ -1,0 +1,3008 @@
+{
+  "AbsSineFourier.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/AbsSineFourier.lean"
+  },
+  "AdjacentRankBBL.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/AdjacentRankBBL.lean"
+  },
+  "AdjacentRankCoverSR.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/AdjacentRankCoverSR.lean"
+  },
+  "AdjacentRankStability.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/AdjacentRankStability.lean"
+  },
+  "AffineRayleigh.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/AffineRayleigh.lean"
+  },
+  "AngleAverage.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/AngleAverage.lean"
+  },
+  "ArcsineChangeVariables.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineChangeVariables.lean"
+  },
+  "ArcsineConstant.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineConstant.lean"
+  },
+  "ArcsineEnergyAlgebra.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineEnergyAlgebra.lean"
+  },
+  "ArcsineEnergyTail.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineEnergyTail.lean"
+  },
+  "ArcsineFirstVariation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineFirstVariation.lean"
+  },
+  "ArcsineHookEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineHookEnergy.lean"
+  },
+  "ArcsineIrrational.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineIrrational.lean"
+  },
+  "ArcsineLinearCoefficient.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineLinearCoefficient.lean"
+  },
+  "ArcsineLinearPairing.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineLinearPairing.lean"
+  },
+  "ArcsineNearMaximizerAlgebra.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineNearMaximizerAlgebra.lean"
+  },
+  "ArcsinePairMoments.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsinePairMoments.lean"
+  },
+  "ArcsinePositionSupport.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/ArcsinePositionSupport.lean"
+  },
+  "ArcsineProfile.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineProfile.lean"
+  },
+  "ArcsineProfileIntegral.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineProfileIntegral.lean"
+  },
+  "ArcsineProfileLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineProfileLaw.lean"
+  },
+  "ArcsineQuarterScale.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineQuarterScale.lean"
+  },
+  "ArcsineReferenceEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineReferenceEnergy.lean"
+  },
+  "ArcsineReferenceRounding.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineReferenceRounding.lean"
+  },
+  "ArcsineResidualBound.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineResidualBound.lean"
+  },
+  "ArcsineRoundedEnergy.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineRoundedEnergy.lean"
+  },
+  "ArcsineRoundedLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ArcsineRoundedLaw.lean"
+  },
+  "ArcsineRoundedPartition.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/ArcsineRoundedPartition.lean"
+  },
+  "ArcsineRoundedYoungDiagram.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/ArcsineRoundedYoungDiagram.lean"
+  },
+  "ArcsineStrictProfile.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/ArcsineStrictProfile.lean"
+  },
+  "ArcsineWeightedReference.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineWeightedReference.lean"
+  },
+  "ArcsineWindowMeans.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineWindowMeans.lean"
+  },
+  "ArcsineWindowStrict.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ArcsineWindowStrict.lean"
+  },
+  "BBLConfiguration.lean": {
+    "action": "added reviewed direct original-SR to BBL weighted-stability reduction",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4ut9tn/m1/BBLConfiguration.lean"
+  },
+  "BBLPolynomialOps.lean": {
+    "action": "added reviewed direct original-SR to BBL weighted-stability reduction",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4ut9tn/m1/BBLPolynomialOps.lean"
+  },
+  "BBLRankTransform.lean": {
+    "action": "added reviewed direct original-SR to BBL weighted-stability reduction",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4ut9tn/m1/BBLRankTransform.lean"
+  },
+  "BBLStabilityReduction.lean": {
+    "action": "added reviewed direct original-SR to BBL weighted-stability reduction",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4ut9tn/m1/BBLStabilityReduction.lean"
+  },
+  "BalancedMayaDefect.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/BalancedMayaDefect.lean"
+  },
+  "BernoulliProjectionMixture.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BernoulliProjectionMixture.lean",
+    "override_note": "Retained integrated bernoulliSubsetWeight API; new Plancherel modules do not use the colliding old names."
+  },
+  "BernoulliVarianceBernstein.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/BernoulliVarianceBernstein.lean"
+  },
+  "Bernstein.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Bernstein.lean"
+  },
+  "BernsteinAlmostSure.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BernsteinAlmostSure.lean"
+  },
+  "BesselAboveEdge.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselAboveEdge.lean"
+  },
+  "BesselAboveEdgeDerivative.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselAboveEdgeDerivative.lean"
+  },
+  "BesselAboveEdgeDerivativeRight.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselAboveEdgeDerivativeRight.lean"
+  },
+  "BesselAddition.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselAddition.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselAllIntervalGood.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/BesselAllIntervalGood.lean"
+  },
+  "BesselAllMoments.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselAllMoments.lean"
+  },
+  "BesselAnalyticDevelopment.lean": {
+    "action": "added",
+    "component": "bessel",
+    "origin": ".ultramath/smy3zyau2/m4/src/BesselAnalyticDevelopment.lean"
+  },
+  "BesselArbitraryCrossing.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselArbitraryCrossing.lean"
+  },
+  "BesselAwayEdgeDerivative.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselAwayEdgeDerivative.lean"
+  },
+  "BesselBelowEdge.lean": {
+    "action": "added",
+    "component": "bessel",
+    "origin": ".ultramath/smy3zyau2/m4/src/BesselBelowEdge.lean"
+  },
+  "BesselBelowEdgeDerivative.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselBelowEdgeDerivative.lean"
+  },
+  "BesselBelowEdgeDerivativeRight.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselBelowEdgeDerivativeRight.lean"
+  },
+  "BesselBelowEdgeFar.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselBelowEdgeFar.lean"
+  },
+  "BesselBernstein.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselBernstein.lean"
+  },
+  "BesselBilinear.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselBilinear.lean"
+  },
+  "BesselCharacteristic.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselCharacteristic.lean"
+  },
+  "BesselCharacteristicError.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselCharacteristicError.lean"
+  },
+  "BesselCharge.lean": {
+    "action": "added accepted Bessel zero-charge support component",
+    "component": "Bessel charge",
+    "origin": ".ultramath/smy455ewt/m3/src/BesselCharge.lean"
+  },
+  "BesselCommutatorOperators.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselCommutatorOperators.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselContour.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselContour.lean"
+  },
+  "BesselCorrelationAssembly.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselCorrelationAssembly.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselCorrelationStep2.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselCorrelationStep2.lean"
+  },
+  "BesselCorrelationTail.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselCorrelationTail.lean",
+    "override_note": "Coordinator review fixes a mem_range coercion, an explicit scalar ring identity, sum normalization, and parenthesized nested absolute values; independently rebuilt with the complete chain and audited."
+  },
+  "BesselCrossingComplete.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselCrossingComplete.lean"
+  },
+  "BesselDerivative.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselDerivative.lean"
+  },
+  "BesselDerivativeRecurrence.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselDerivativeRecurrence.lean"
+  },
+  "BesselDerivativeSymmetry.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselDerivativeSymmetry.lean"
+  },
+  "BesselDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselDevelopment.lean"
+  },
+  "BesselDiagonalProjectionDerivative.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BesselDiagonalProjectionDerivative.lean"
+  },
+  "BesselDifferenceFourier.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselDifferenceFourier.lean"
+  },
+  "BesselEdge.lean": {
+    "action": "added",
+    "component": "bessel",
+    "origin": ".ultramath/smy3zyau2/m4/src/BesselEdge.lean"
+  },
+  "BesselExpLommel.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BesselExpLommel.lean"
+  },
+  "BesselExteriorTail.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselExteriorTail.lean"
+  },
+  "BesselFarTail.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselFarTail.lean"
+  },
+  "BesselFinitePerturbation.lean": {
+    "action": "added",
+    "component": "plancherel",
+    "origin": ".ultramath/smy3zyau2/m2/src/BesselFinitePerturbation.lean"
+  },
+  "BesselFourier.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselFourier.lean"
+  },
+  "BesselFourierComparison.lean": {
+    "action": "added",
+    "component": "bessel",
+    "origin": ".ultramath/smy3zyau2/m4/src/BesselFourierComparison.lean"
+  },
+  "BesselFourthRootAlgebra.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselFourthRootAlgebra.lean"
+  },
+  "BesselFullCrossing.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselFullCrossing.lean"
+  },
+  "BesselInfiniteCrossing.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselInfiniteCrossing.lean"
+  },
+  "BesselInfinitePair.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselInfinitePair.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselInfiniteVolume.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselInfiniteVolume.lean"
+  },
+  "BesselInt.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselInt.lean"
+  },
+  "BesselIntervalCentering.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/BesselIntervalCentering.lean"
+  },
+  "BesselIntervalCrossing.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselIntervalCrossing.lean"
+  },
+  "BesselJ.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselJ.lean"
+  },
+  "BesselKernel.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselKernel.lean"
+  },
+  "BesselKernelPrime.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselKernelPrime.lean"
+  },
+  "BesselKernelUniform.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselKernelUniform.lean"
+  },
+  "BesselLagCorrelationBound.lean": {
+    "action": "added independently reviewed direct Bessel lag logarithmic-summability component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy57injx/m1/BesselLagCorrelationBound.lean",
+    "override_note": "Coordinator mechanically renamed the local besselLagCorrelation_nonneg lemma to besselLagCorrelation_nonneg_direct to avoid collision with the already integrated BesselCorrelationTail declaration.",
+    "verification": "Independent 3-module rebuild and 15 standard-only audits."
+  },
+  "BesselLagDiagonalSummable.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselLagDiagonalSummable.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselLagFourierCommutator.lean": {
+    "action": "added independently reviewed unconditional lag-correlation Fourier identity component",
+    "component": "Bessel mean asymptotics and actual Fourier identity",
+    "origin": ".ultramath/smy5b0y06/m1/BesselLagFourierCommutator.lean",
+    "verification": "Fresh independent 4-module rebuild and 8 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "BesselLagFourierCore.lean": {
+    "action": "added independently reviewed unconditional lag-correlation Fourier identity component",
+    "component": "Bessel mean asymptotics and actual Fourier identity",
+    "origin": ".ultramath/smy5b0y06/m1/BesselLagFourierCore.lean",
+    "verification": "Fresh independent 4-module rebuild and 8 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "BesselLagFourierIdentity.lean": {
+    "action": "added independently reviewed unconditional lag-correlation Fourier identity component",
+    "component": "Bessel mean asymptotics and actual Fourier identity",
+    "origin": ".ultramath/smy5b0y06/m1/BesselLagFourierIdentity.lean",
+    "verification": "Fresh independent 4-module rebuild and 8 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "BesselLagFourierQuadrant.lean": {
+    "action": "added independently reviewed unconditional lag-correlation Fourier identity component",
+    "component": "Bessel mean asymptotics and actual Fourier identity",
+    "origin": ".ultramath/smy5b0y06/m1/BesselLagFourierQuadrant.lean",
+    "verification": "Fresh independent 4-module rebuild and 8 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "BesselLagLogSummable.lean": {
+    "action": "added independently reviewed direct Bessel lag logarithmic-summability component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy57injx/m1/BesselLagLogSummable.lean",
+    "override_note": "Coordinator mechanically renamed the local besselLagCorrelation_nonneg lemma to besselLagCorrelation_nonneg_direct to avoid collision with the already integrated BesselCorrelationTail declaration.",
+    "verification": "Independent 3-module rebuild and 15 standard-only audits."
+  },
+  "BesselLagProductBound.lean": {
+    "action": "added independently reviewed direct Bessel lag logarithmic-summability component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy57injx/m1/BesselLagProductBound.lean",
+    "verification": "Independent 3-module rebuild and 15 standard-only audits."
+  },
+  "BesselLeading.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/BesselLeading.lean"
+  },
+  "BesselLeadingComplete.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/BesselLeadingComplete.lean"
+  },
+  "BesselLocalDerivative.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselLocalDerivative.lean"
+  },
+  "BesselLommel.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BesselLommel.lean"
+  },
+  "BesselLpConvolution.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselLpConvolution.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselMeanProfileIdentity.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselMeanProfileIdentity.lean"
+  },
+  "BesselMeanProfileLag.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselMeanProfileLag.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselMomentComparison.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselMomentComparison.lean"
+  },
+  "BesselNearEdgeDerivative.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselNearEdgeDerivative.lean"
+  },
+  "BesselNonCorrelationMean.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselNonCorrelationMean.lean"
+  },
+  "BesselOscillatory.lean": {
+    "action": "added",
+    "component": "bessel",
+    "origin": ".ultramath/smy3zyau2/m4/src/BesselOscillatory.lean"
+  },
+  "BesselPairLaw.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/BesselPairLaw.lean"
+  },
+  "BesselPositiveExteriorTail.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/BesselPositiveExteriorTail.lean"
+  },
+  "BesselPrimeRecurrence.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BesselPrimeRecurrence.lean"
+  },
+  "BesselProfileFourier.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselProfileFourier.lean"
+  },
+  "BesselProfileImproper.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselProfileImproper.lean"
+  },
+  "BesselProfileIntegral.lean": {
+    "action": "added",
+    "component": "bessel",
+    "origin": ".ultramath/smy3zyau2/m4/src/BesselProfileIntegral.lean"
+  },
+  "BesselProjectionIdempotence.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselProjectionIdempotence.lean"
+  },
+  "BesselProjectionOperator.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".scratch/fourier-repair/BesselProjectionOperator.lean",
+    "override_note": "Coordinator repaired the worker draft: explicit subtype-tsum normalization, direct phase-entry reindexing, and removal of tactics after goals closed. Original mathematical statements preserved; independently rebuilt in the 11-module review.",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselSecondMoment.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselSecondMoment.lean"
+  },
+  "BesselShiftOperator.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselShiftOperator.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselShiftedLommel.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BesselShiftedLommel.lean"
+  },
+  "BesselSquareLaw.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselSquareLaw.lean"
+  },
+  "BesselStationaryAmplitude.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/BesselStationaryAmplitude.lean"
+  },
+  "BesselStationaryIntegral.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/BesselStationaryIntegral.lean"
+  },
+  "BesselTelescoping.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselTelescoping.lean"
+  },
+  "BesselTentMean.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/BesselTentMean.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "BesselTotalCount.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselTotalCount.lean"
+  },
+  "BesselTraceNondegenerate.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/BesselTraceNondegenerate.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "BesselTwoSidedConcentration.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/BesselTwoSidedConcentration.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "BesselUniform.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselUniform.lean"
+  },
+  "BesselUniformDerivative.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/BesselUniformDerivative.lean"
+  },
+  "BesselVacuumLaw.lean": {
+    "action": "added",
+    "component": "plancherel",
+    "origin": ".ultramath/smy3zyau2/m2/src/BesselVacuumLaw.lean"
+  },
+  "BesselVanDerCorput.lean": {
+    "action": "added",
+    "component": "bessel",
+    "origin": ".ultramath/smy3zyau2/m4/src/BesselVanDerCorput.lean"
+  },
+  "BesselWeightedAsymptotic.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/BesselWeightedAsymptotic.lean"
+  },
+  "BesselWeightedOscillatory.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/BesselWeightedOscillatory.lean"
+  },
+  "BesselWindowBernstein.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/BesselWindowBernstein.lean"
+  },
+  "BesselWindowLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BesselWindowLaw.lean"
+  },
+  "BesselWindowRankCNA.lean": {
+    "action": "added reviewed rank-conditional CNA and actual Bessel-window concentration",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4z3tw3/m1/src/BesselWindowRankCNA.lean"
+  },
+  "BesselWindowVariance.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/BesselWindowVariance.lean"
+  },
+  "BinaryBadWindow.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BinaryBadWindow.lean"
+  },
+  "BinaryHookEvent.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BinaryHookEvent.lean"
+  },
+  "BinaryMGF.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/BinaryMGF.lean"
+  },
+  "BinarySturmian.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BinarySturmian.lean"
+  },
+  "BlockDeterminant.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/BlockDeterminant.lean"
+  },
+  "BooBesselDefectWindow.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/BooBesselDefectWindow.lean"
+  },
+  "BooCountableLEnsemble.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooCountableLEnsemble.lean"
+  },
+  "BooDefectClassification.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooDefectClassification.lean"
+  },
+  "BooDefectGauge.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooDefectGauge.lean",
+    "override_note": "Integration compatibility: renamed booCorrelationWindowKernel to booCorrelationWindowKernelApprox to avoid collision with the independently reviewed combinatorial BOO package. Mechanical identifier-only change."
+  },
+  "BooDeterminantalDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BooDeterminantalDevelopment.lean"
+  },
+  "BooDiagonalDerivative.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooDiagonalDerivative.lean"
+  },
+  "BooDiagonalResolvent.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooDiagonalResolvent.lean"
+  },
+  "BooFiniteLEnsemble.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooFiniteLEnsemble.lean"
+  },
+  "BooFiniteSetCorrelations.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/BooFiniteSetCorrelations.lean"
+  },
+  "BooFiniteSetLEnsemble.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/BooFiniteSetLEnsemble.lean"
+  },
+  "BooFullResolvent.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooFullResolvent.lean"
+  },
+  "BooGeneratingApproximation.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooGeneratingApproximation.lean",
+    "override_note": "Integration compatibility: renamed booCorrelationWindowKernel to booCorrelationWindowKernelApprox to avoid collision with the independently reviewed combinatorial BOO package. Mechanical identifier-only change."
+  },
+  "BooLKernel.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/BooLKernel.lean"
+  },
+  "BooLPartitionFunction.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/BooLPartitionFunction.lean"
+  },
+  "BooLawIdentificationCriterion.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/BooLawIdentificationCriterion.lean"
+  },
+  "BooLeftResolvent.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooLeftResolvent.lean"
+  },
+  "BooMixedDerivative.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooMixedDerivative.lean"
+  },
+  "BooMixedGlobal.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooMixedGlobal.lean",
+    "override_note": "Integration compatibility: renamed booCorrelationWindowKernel to booCorrelationWindowKernelApprox to avoid collision with the independently reviewed combinatorial BOO package. Mechanical identifier-only change."
+  },
+  "BooMixedKDotL.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooMixedKDotL.lean"
+  },
+  "BooMixedResolvent.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooMixedResolvent.lean"
+  },
+  "BooResolvent.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooResolvent.lean"
+  },
+  "BooResolventApproximation.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooResolventApproximation.lean"
+  },
+  "BooSquareSummability.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/BooSquareSummability.lean"
+  },
+  "BooUnbalancedMinor.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/BooUnbalancedMinor.lean"
+  },
+  "BooWindowDeterminant.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/BooWindowDeterminant.lean",
+    "override_note": "Integration compatibility: renamed booCorrelationWindowKernel to booCorrelationWindowKernelApprox to avoid collision with the independently reviewed combinatorial BOO package. Mechanical identifier-only change."
+  },
+  "BooleanCoverTransport.lean": {
+    "action": "added finite SCP to one-step-cover and concentration component",
+    "component": "sequential covering",
+    "origin": ".ultramath/smy4fli85/m1/src/BooleanCoverTransport.lean"
+  },
+  "BooleanSequentialConcentration.lean": {
+    "action": "added finite SCP to one-step-cover and concentration component",
+    "component": "sequential covering",
+    "origin": ".ultramath/smy4fli85/m1/src/BooleanSequentialConcentration.lean"
+  },
+  "BooleanSequentialCover.lean": {
+    "action": "added finite SCP to one-step-cover and concentration component",
+    "component": "sequential covering",
+    "origin": ".ultramath/smy4fli85/m1/src/BooleanSequentialCover.lean"
+  },
+  "BoundedConcentration.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BoundedConcentration.lean"
+  },
+  "BoundedMartingale.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BoundedMartingale.lean"
+  },
+  "BulkFiberIdentification.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BulkFiberIdentification.lean"
+  },
+  "BulkSummation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/BulkSummation.lean"
+  },
+  "CNACovering.lean": {
+    "action": "added homogeneous CNA and rank-one covering component",
+    "component": "CNA covering",
+    "origin": ".ultramath/smy4iwu7w/m1/src/CNACovering.lean"
+  },
+  "CanonicalDimensionAdapter.lean": {
+    "action": "added canonical dimension adapter",
+    "origin": ".scratch/dimension-adapter/CanonicalDimensionAdapter.lean"
+  },
+  "CanonicalPlancherelDimension.lean": {
+    "action": "added standard-tableau Plancherel weight adapter",
+    "origin": ".scratch/dimension-adapter/CanonicalPlancherelDimension.lean"
+  },
+  "CanonicalSaxlDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CanonicalSaxlDevelopment.lean"
+  },
+  "CanonicalSaxlDimensionInterface.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CanonicalSaxlDimensionInterface.lean"
+  },
+  "CanonicalSaxlKronecker.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CanonicalSaxlKronecker.lean"
+  },
+  "CanonicalSaxlLabels.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CanonicalSaxlLabels.lean"
+  },
+  "CauchyBinet.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CauchyBinet.lean"
+  },
+  "CauchyDeterminant.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/CauchyDeterminant.lean"
+  },
+  "CenteredLinearBound.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CenteredLinearBound.lean"
+  },
+  "CentralArcsineReference.lean": {
+    "action": "added",
+    "component": "central",
+    "origin": ".ultramath/smy42cgkx/m4/src/CentralArcsineReference.lean"
+  },
+  "CentralCompactness.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralCompactness.lean"
+  },
+  "CentralCrystallization.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralCrystallization.lean"
+  },
+  "CentralCrystallizationComplete.lean": {
+    "action": "added",
+    "component": "central",
+    "origin": ".ultramath/smy42cgkx/m4/src/CentralCrystallizationComplete.lean"
+  },
+  "CentralCrystallizationDischarged.lean": {
+    "action": "added",
+    "component": "central",
+    "origin": ".ultramath/smy42cgkx/m4/src/CentralCrystallizationDischarged.lean"
+  },
+  "CentralEmpirical.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralEmpirical.lean"
+  },
+  "CentralEmpiricalCounts.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralEmpiricalCounts.lean"
+  },
+  "CentralEmpiricalEvents.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralEmpiricalEvents.lean"
+  },
+  "CentralEmpiricalMain.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralEmpiricalMain.lean"
+  },
+  "CentralEmpiricalShift.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralEmpiricalShift.lean"
+  },
+  "CentralEventLimit.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CentralEventLimit.lean"
+  },
+  "CentralExteriorCounts.lean": {
+    "action": "added",
+    "component": "central",
+    "origin": ".ultramath/smy42cgkx/m4/src/CentralExteriorCounts.lean"
+  },
+  "CentralFullWeakLimit.lean": {
+    "action": "added",
+    "component": "central",
+    "origin": ".ultramath/smy42cgkx/m4/src/CentralFullWeakLimit.lean"
+  },
+  "CentralPositionRiemann.lean": {
+    "action": "added",
+    "component": "central",
+    "origin": ".ultramath/smy42cgkx/m4/src/CentralPositionRiemann.lean"
+  },
+  "CentralResidualCounts.lean": {
+    "action": "added",
+    "component": "central",
+    "origin": ".ultramath/smy42cgkx/m4/src/CentralResidualCounts.lean"
+  },
+  "CharacterReality.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CharacterReality.lean"
+  },
+  "CharacterTableDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CharacterTableDevelopment.lean"
+  },
+  "CircleMoments.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CircleMoments.lean"
+  },
+  "ClassMoments.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ClassMoments.lean"
+  },
+  "ClippedBooleanConcentration.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/ClippedBooleanConcentration.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "ClippedConcentrationScale.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/ClippedConcentrationScale.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "ClippedEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ClippedEnergy.lean"
+  },
+  "CoefficientBounds.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CoefficientBounds.lean"
+  },
+  "CompleteFDRepCoverage.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CompleteFDRepCoverage.lean"
+  },
+  "CompleteFDRepTable.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CompleteFDRepTable.lean"
+  },
+  "Concentration.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Concentration.lean"
+  },
+  "ConditionalFibers.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ConditionalFibers.lean"
+  },
+  "ConditionalNegativeAssociation.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/ConditionalNegativeAssociation.lean"
+  },
+  "ConditionalRounding.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ConditionalRounding.lean"
+  },
+  "ContinuumDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ContinuumDevelopment.lean"
+  },
+  "ContinuumPotential.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ContinuumPotential.lean"
+  },
+  "ContractionDeterminantalLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ContractionDeterminantalLaw.lean"
+  },
+  "ContractionStability.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ContractionStability.lean"
+  },
+  "CosineKernel.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/CosineKernel.lean"
+  },
+  "CosineSquareSeries.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CosineSquareSeries.lean"
+  },
+  "CotangentReal.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CotangentReal.lean"
+  },
+  "CoveringConcentration.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CoveringConcentration.lean"
+  },
+  "CycleTypeBounds.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/CycleTypeBounds.lean"
+  },
+  "CylinderPinningNA.lean": {
+    "action": "added reviewed rank-conditional CNA and actual Bessel-window concentration",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4z3tw3/m1/src/CylinderPinningNA.lean"
+  },
+  "DeterminantalComplement.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/DeterminantalComplement.lean"
+  },
+  "DeterminantalDefectGenerating.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/DeterminantalDefectGenerating.lean"
+  },
+  "DeterminantalDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/DeterminantalDevelopment.lean"
+  },
+  "DeterminantalExpansion.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/DeterminantalExpansion.lean"
+  },
+  "DirichletL1.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/DirichletL1.lean"
+  },
+  "DirichletWeight.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/DirichletWeight.lean"
+  },
+  "Discrepancy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Discrepancy.lean"
+  },
+  "DiscreteSineEntropy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/DiscreteSineEntropy.lean"
+  },
+  "DmaxDoubleSeries.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/DmaxDoubleSeries.lean"
+  },
+  "DurfeeHookProduct.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/DurfeeHookProduct.lean"
+  },
+  "DyadicShellSum.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/DyadicShellSum.lean"
+  },
+  "DyadicShellSum2.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/DyadicShellSum2.lean"
+  },
+  "EdgeFirstTerm.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EdgeFirstTerm.lean"
+  },
+  "EdgeProfileSum.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EdgeProfileSum.lean"
+  },
+  "EdgeRatioCrossing.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/EdgeRatioCrossing.lean"
+  },
+  "EdgeRatioShell.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/EdgeRatioShell.lean"
+  },
+  "EdgeRatioShell2.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/EdgeRatioShell2.lean"
+  },
+  "EdgeShellBasic.lean": {
+    "action": "added reviewed all-order Bessel and bilateral crossing component",
+    "component": "Bessel crossing",
+    "origin": ".ultramath/smy4fli85/m2/src/EdgeShellBasic.lean"
+  },
+  "EmpiricalLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EmpiricalLaw.lean"
+  },
+  "EndpointBounds.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EndpointBounds.lean"
+  },
+  "EndpointFull.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EndpointFull.lean"
+  },
+  "EntropyAssembly.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EntropyAssembly.lean"
+  },
+  "EntropyPhase5.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EntropyPhase5.lean"
+  },
+  "EntropyPhase6.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EntropyPhase6.lean"
+  },
+  "EntropyScalarTail.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/EntropyScalarTail.lean"
+  },
+  "EntropyTailDecay.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/EntropyTailDecay.lean"
+  },
+  "ExactEvaluations.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ExactEvaluations.lean"
+  },
+  "ExponentialLogCubeBound.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/ExponentialLogCubeBound.lean"
+  },
+  "ExteriorFiberIdentification.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ExteriorFiberIdentification.lean"
+  },
+  "ExtremeCompleteFDRepData.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ExtremeCompleteFDRepData.lean"
+  },
+  "ExtremePartitionTable.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ExtremePartitionTable.lean"
+  },
+  "ExtremeRepresentations.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ExtremeRepresentations.lean"
+  },
+  "ExtremeTableaux.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ExtremeTableaux.lean"
+  },
+  "FactoredProjectionLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FactoredProjectionLaw.lean"
+  },
+  "FactorialBounds.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FactorialBounds.lean"
+  },
+  "FairAdjacentPMF.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/FairAdjacentPMF.lean"
+  },
+  "FarField.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FarField.lean"
+  },
+  "FinalIntegration.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FinalIntegration.lean"
+  },
+  "FiniteFiberDisintegration.lean": {
+    "action": "added finite SCP to one-step-cover and concentration component",
+    "component": "sequential covering",
+    "origin": ".ultramath/smy4fli85/m1/src/FiniteFiberDisintegration.lean"
+  },
+  "FiniteFourier.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FiniteFourier.lean"
+  },
+  "FiniteMayaInverse.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/FiniteMayaInverse.lean"
+  },
+  "FiniteSkewResolventError.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/FiniteSkewResolventError.lean"
+  },
+  "FiniteStrassen.lean": {
+    "action": "added finite Strassen monotone coupling component",
+    "component": "finite Strassen",
+    "origin": ".ultramath/smy48nxq8/m1/src/FiniteStrassen.lean"
+  },
+  "FiniteThresholdRounding.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/FiniteThresholdRounding.lean"
+  },
+  "FiniteTotalVariation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FiniteTotalVariation.lean"
+  },
+  "FiniteWindowConsistency.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FiniteWindowConsistency.lean"
+  },
+  "FiniteWindowEmbedding.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FiniteWindowEmbedding.lean"
+  },
+  "FirstVariation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FirstVariation.lean"
+  },
+  "FirstVariationEstimate.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FirstVariationEstimate.lean"
+  },
+  "FirstVariationPairing.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/FirstVariationPairing.lean"
+  },
+  "FirstVariationTerms.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FirstVariationTerms.lean"
+  },
+  "ForwardCornerRecurrence.lean": {
+    "action": "added",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/ForwardCornerRecurrence.lean"
+  },
+  "FourierDual.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FourierDual.lean"
+  },
+  "FourierTent.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/FourierTent.lean"
+  },
+  "FresnelAsymptotic.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/FresnelAsymptotic.lean"
+  },
+  "FresnelError.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/FresnelError.lean"
+  },
+  "FresnelLeading.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/FresnelLeading.lean"
+  },
+  "FrobeniusDiagram.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/FrobeniusDiagram.lean"
+  },
+  "FrobeniusUpdate.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/FrobeniusUpdate.lean"
+  },
+  "GaussianPerturbation.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/GaussianPerturbation.lean"
+  },
+  "GeneralArcsineHookDensity.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GeneralArcsineHookDensity.lean"
+  },
+  "GeneralFactoredProjectionLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GeneralFactoredProjectionLaw.lean"
+  },
+  "GeneralHookCompatibility.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GeneralHookCompatibility.lean"
+  },
+  "GeneralHookProbability.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GeneralHookProbability.lean"
+  },
+  "GeneralLocalHookCounts.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GeneralLocalHookCounts.lean"
+  },
+  "GeometricCutoff.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GeometricCutoff.lean"
+  },
+  "GlobalActualBootstrap.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalActualBootstrap.lean"
+  },
+  "GlobalBasicEnergy.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalBasicEnergy.lean"
+  },
+  "GlobalBootstrappedLower.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalBootstrappedLower.lean"
+  },
+  "GlobalCentralCrystallization.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalCentralCrystallization.lean"
+  },
+  "GlobalCumulativeBridge.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalCumulativeBridge.lean"
+  },
+  "GlobalCutoffErrorBound.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalCutoffErrorBound.lean"
+  },
+  "GlobalCutoffLower.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalCutoffLower.lean"
+  },
+  "GlobalDiscrepancy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GlobalDiscrepancy.lean"
+  },
+  "GlobalDiscrepancyLittleO.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalDiscrepancyLittleO.lean"
+  },
+  "GlobalErrorComponents.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalErrorComponents.lean"
+  },
+  "GlobalFiberIdentification.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GlobalFiberIdentification.lean"
+  },
+  "GlobalHookLimit.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalHookLimit.lean"
+  },
+  "GlobalInformationLower.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalInformationLower.lean"
+  },
+  "GlobalLagOneResidual.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalLagOneResidual.lean"
+  },
+  "GlobalLowInformation.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalLowInformation.lean"
+  },
+  "GlobalMainTheorem.lean": {
+    "action": "added reviewed combined maximal-degree and crystallization theorem",
+    "component": "global maximal degree theorem",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalMainTheorem.lean"
+  },
+  "GlobalMaximalDegree.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GlobalMaximalDegree.lean"
+  },
+  "GlobalMaximalEstimates.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GlobalMaximalEstimates.lean"
+  },
+  "GlobalMaximum.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalMaximum.lean"
+  },
+  "GlobalMaximumUpper.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalMaximumUpper.lean"
+  },
+  "GlobalMayaFirstVariation.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalMayaFirstVariation.lean"
+  },
+  "GlobalMayaHeight.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalMayaHeight.lean"
+  },
+  "GlobalMayaLowerBound.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalMayaLowerBound.lean"
+  },
+  "GlobalMayaSupport.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalMayaSupport.lean"
+  },
+  "GlobalNearMaximizer.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalNearMaximizer.lean",
+    "override_note": "Coordinator review adds beta-reduction before the exact-arcsine-density rewrite; independently rebuilt and audited."
+  },
+  "GlobalNearMaximizerResidual.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalNearMaximizerResidual.lean"
+  },
+  "GlobalNearResidual.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalNearResidual.lean"
+  },
+  "GlobalScalarBounds.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalScalarBounds.lean"
+  },
+  "GlobalScaleLimits.lean": {
+    "action": "added reviewed near-maximizer crystallization and hook-count component",
+    "component": "global crystallization",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalScaleLimits.lean"
+  },
+  "GlobalSupportChoice.lean": {
+    "action": "added reviewed unconditional global maximal-degree component",
+    "component": "global maximum",
+    "origin": ".ultramath/smy4fli85/m3/src/GlobalSupportChoice.lean"
+  },
+  "GoodEventActualMaya.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/GoodEventActualMaya.lean"
+  },
+  "GoodEventClippedBounds.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/GoodEventClippedBounds.lean"
+  },
+  "GoodEventComplete.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/GoodEventComplete.lean"
+  },
+  "GoodEventCutoffBounds.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/GoodEventCutoffBounds.lean"
+  },
+  "GoodEventEnergy.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/GoodEventEnergy.lean"
+  },
+  "GoodEventEnergyExpansion.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/GoodEventEnergyExpansion.lean"
+  },
+  "GoodEventExterior.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/GoodEventExterior.lean"
+  },
+  "GoodEventExteriorScale.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/GoodEventExteriorScale.lean"
+  },
+  "GoodEventMeanTransfer.lean": {
+    "action": "added reviewed good-event energy and Bessel all-interval concentration component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m2/GoodEventMeanTransfer.lean"
+  },
+  "GoodEventWindowScale.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/GoodEventWindowScale.lean"
+  },
+  "GroupAlgebraCenter.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/GroupAlgebraCenter.lean"
+  },
+  "HHalfEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HHalfEnergy.lean"
+  },
+  "HHalfPairing.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HHalfPairing.lean"
+  },
+  "HardyRamanujanIntegration.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HardyRamanujanIntegration.lean"
+  },
+  "HeightEstimate.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HeightEstimate.lean"
+  },
+  "HomogeneousCovering.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/HomogeneousCovering.lean"
+  },
+  "HookCoefficientSeries.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookCoefficientSeries.lean"
+  },
+  "HookCounts.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookCounts.lean"
+  },
+  "HookEnergyExact.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookEnergyExact.lean"
+  },
+  "HookEnergyExpansion.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookEnergyExpansion.lean"
+  },
+  "HookFormula.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookFormula.lean"
+  },
+  "HookLengthDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookLengthDevelopment.lean"
+  },
+  "HookLengthFormula.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookLengthFormula.lean"
+  },
+  "HookLengthLog.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/HookLengthLog.lean"
+  },
+  "HookSideBound.lean": {
+    "action": "added",
+    "component": "side",
+    "origin": ".ultramath/smy42cgkx/m1/src/HookSideBound.lean"
+  },
+  "IncreasingSubsequence.lean": {
+    "action": "added",
+    "component": "side",
+    "origin": ".ultramath/smy42cgkx/m1/src/IncreasingSubsequence.lean"
+  },
+  "InfiniteGram.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/InfiniteGram.lean"
+  },
+  "InfiniteSumCauchySchwarz.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/InfiniteSumCauchySchwarz.lean"
+  },
+  "IntegerTail.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/IntegerTail.lean"
+  },
+  "IntegerTailLaw.lean": {
+    "action": "added reviewed Bessel mean-profile and local-derivative partial component",
+    "component": "Bessel analysis",
+    "origin": ".ultramath/smy455ewt/m1/src/IntegerTailLaw.lean"
+  },
+  "IntervalCrossing.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/IntervalCrossing.lean"
+  },
+  "IntervalEnergyInvariance.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/IntervalEnergyInvariance.lean"
+  },
+  "IntervalResidualEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/IntervalResidualEnergy.lean"
+  },
+  "Kronecker.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Kronecker.lean"
+  },
+  "KroneckerAlmostSure.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/KroneckerAlmostSure.lean"
+  },
+  "KroneckerAsymptotics.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/KroneckerAsymptotics.lean"
+  },
+  "KroneckerConsequences.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/KroneckerConsequences.lean"
+  },
+  "KroneckerDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/KroneckerDevelopment.lean"
+  },
+  "KroneckerFinalAssembly.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/KroneckerFinalAssembly.lean"
+  },
+  "KroneckerTotalVariation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/KroneckerTotalVariation.lean"
+  },
+  "LEnsemble.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/LEnsemble.lean"
+  },
+  "LargestTypicalDegrees.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LargestTypicalDegrees.lean"
+  },
+  "LargestTypicalDegreesIntegration.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LargestTypicalDegreesIntegration.lean"
+  },
+  "LargestTypicalDegreesPhase3.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LargestTypicalDegreesPhase3.lean"
+  },
+  "LargestTypicalDegreesPhase4.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LargestTypicalDegreesPhase4.lean"
+  },
+  "LargestTypicalDegreesPhase5.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LargestTypicalDegreesPhase5.lean"
+  },
+  "LargestTypicalDegreesPhase6.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LargestTypicalDegreesPhase6.lean"
+  },
+  "LawFirstVariation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LawFirstVariation.lean"
+  },
+  "LinearDiscrepancy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LinearDiscrepancy.lean"
+  },
+  "LocalHookCounts.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LocalHookCounts.lean"
+  },
+  "LocalUniform.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LocalUniform.lean"
+  },
+  "LogCosineKernel.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/LogCosineKernel.lean"
+  },
+  "LogCosineKernelL1.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/LogCosineKernelL1.lean"
+  },
+  "LogCosineKernelUniversal.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/LogCosineKernelUniversal.lean"
+  },
+  "LogCosineWeightL1.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/LogCosineWeightL1.lean"
+  },
+  "MatrixCenter.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/MatrixCenter.lean"
+  },
+  "MatrixSkewResolvent.lean": {
+    "action": "added reviewed bilateral BOO resolvent, Lommel, contraction, and summability component",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4fyu2x/m1/src/MatrixSkewResolvent.lean"
+  },
+  "MaximalDegreeDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/MaximalDegreeDevelopment.lean"
+  },
+  "MaximalKronecker.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/MaximalKronecker.lean"
+  },
+  "MaximalKroneckerAsymptotics.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/MaximalKroneckerAsymptotics.lean"
+  },
+  "Maya.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Maya.lean"
+  },
+  "MayaDefects.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/MayaDefects.lean"
+  },
+  "MayaEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/MayaEnergy.lean"
+  },
+  "MayaHoleEnumeration.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/MayaHoleEnumeration.lean"
+  },
+  "MeanTransfer.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/MeanTransfer.lean"
+  },
+  "MomentComparison.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/MomentComparison.lean"
+  },
+  "NearFieldBulk.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/NearFieldBulk.lean"
+  },
+  "NearFieldSummation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/NearFieldSummation.lean"
+  },
+  "NearWindowChange.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/NearWindowChange.lean"
+  },
+  "NestedFiberMixture.lean": {
+    "action": "added finite SCP to one-step-cover and concentration component",
+    "component": "sequential covering",
+    "origin": ".ultramath/smy4fli85/m1/src/NestedFiberMixture.lean"
+  },
+  "NestedFilter.lean": {
+    "action": "added homogeneous CNA and rank-one covering component",
+    "component": "CNA covering",
+    "origin": ".ultramath/smy4iwu7w/m1/src/NestedFilter.lean"
+  },
+  "NextIntegration.lean": {
+    "action": "new candidate umbrella",
+    "origin": "coordinator"
+  },
+  "NodalForward.lean": {
+    "action": "added",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/NodalForward.lean"
+  },
+  "NodalIdentity.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/NodalIdentity.lean"
+  },
+  "NonhomogeneousConcentration.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/NonhomogeneousConcentration.lean"
+  },
+  "OneJumpCover.lean": {
+    "action": "added homogeneous CNA and rank-one covering component",
+    "component": "CNA covering",
+    "origin": ".ultramath/smy4iwu7w/m1/src/OneJumpCover.lean"
+  },
+  "OneStepCoveringExtras.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/OneStepCoveringExtras.lean"
+  },
+  "OrderedConcentration.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/OrderedConcentration.lean"
+  },
+  "OrderedFiltration.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/OrderedFiltration.lean"
+  },
+  "OrderedIncrement.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/OrderedIncrement.lean"
+  },
+  "OrderedLists.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/OrderedLists.lean"
+  },
+  "OrderedPrefixFiber.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/OrderedPrefixFiber.lean"
+  },
+  "OrderedSampling.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/OrderedSampling.lean"
+  },
+  "OriginalSRBBL.lean": {
+    "action": "added reviewed direct original-SR to BBL weighted-stability reduction",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4ut9tn/m1/OriginalSRBBL.lean"
+  },
+  "OriginalSRComplete.lean": {
+    "action": "added unconditional original-SR BBL stability and adjacent-rank covering capstone",
+    "component": "strong Rayleigh and covering",
+    "origin": "coordinator"
+  },
+  "OrthogonalProjectionLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/OrthogonalProjectionLaw.lean"
+  },
+  "PMFStrassen.lean": {
+    "action": "added finite Strassen monotone coupling component",
+    "component": "finite Strassen",
+    "origin": ".ultramath/smy48nxq8/m1/src/PMFStrassen.lean"
+  },
+  "PMFTransportMixture.lean": {
+    "action": "added finite SCP to one-step-cover and concentration component",
+    "component": "sequential covering",
+    "origin": ".ultramath/smy4fli85/m1/src/PMFTransportMixture.lean"
+  },
+  "PairMinor.lean": {
+    "action": "added accepted Bessel zero-charge support component",
+    "component": "Bessel charge",
+    "origin": ".ultramath/smy455ewt/m3/src/PairMinor.lean"
+  },
+  "PaperBesselFiniteDimensionalLaws.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/PaperBesselFiniteDimensionalLaws.lean"
+  },
+  "PaperEnergyTail.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/PaperEnergyTail.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "PaperHalfWindow.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/PaperHalfWindow.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "PaperMainTheorems.lean": {
+    "action": "added coordinator final unconditional mean and three-main-theorem assembly",
+    "component": "completed paper main theorems",
+    "origin": "coordinator, compiled at .scratch/final-paper/PaperMainTheorems.lean",
+    "verification": "Final 17-declaration standard-only audit includes the actual three main-theorem declarations; no mean hypothesis remains."
+  },
+  "PaperMaximalDegree.lean": {
+    "action": "added explicit rounded-partition quarter-root asymptotic adapter",
+    "component": "global maximal degree theorem",
+    "origin": "coordinator"
+  },
+  "PaperMeanAssembly.lean": {
+    "action": "added coordinator final unconditional mean and three-main-theorem assembly",
+    "component": "completed paper main theorems",
+    "origin": "coordinator, compiled at .scratch/mean-final-adapter/PaperMeanAssembly.lean",
+    "verification": "Final 17-declaration standard-only audit includes the actual three main-theorem declarations; no mean hypothesis remains."
+  },
+  "PaperReferenceBounds.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/PaperReferenceBounds.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "PaperTypicalKronecker.lean": {
+    "action": "added independently reviewed clipped-concentration and final entropy-tail component",
+    "component": "clipped concentration and conditional final entropy/Kronecker assembly",
+    "origin": ".ultramath/smy51owvv/m1/src/PaperTypicalKronecker.lean",
+    "verification": "Fresh independent 8-module rebuild and 25 standard-only audits; integrated copies byte-identical to reviewed sources."
+  },
+  "PartitionKronecker.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PartitionKronecker.lean"
+  },
+  "PartitionLower.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PartitionLower.lean"
+  },
+  "PartitionRecurrence.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PartitionRecurrence.lean"
+  },
+  "PartitionUpper.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PartitionUpper.lean"
+  },
+  "PartitionYoungDiagram.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PartitionYoungDiagram.lean",
+    "override_note": "Retained integrated computable compatibility-superset version; did not regress to component copy."
+  },
+  "Phase5Bridges.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Phase5Bridges.lean"
+  },
+  "Phase5Coverage.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Phase5Coverage.lean"
+  },
+  "Phase6Capstones.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Phase6Capstones.lean"
+  },
+  "Phase6Coverage.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Phase6Coverage.lean"
+  },
+  "PlancherelBesselInterface.lean": {
+    "action": "added",
+    "component": "plancherel",
+    "origin": ".ultramath/smy3zyau2/m2/src/PlancherelBesselInterface.lean"
+  },
+  "PlancherelBesselMeanDecomposition.lean": {
+    "action": "added independently rebuilt in-progress mean/operator component; Fourier identity remains open",
+    "component": "Bessel mean asymptotics and unitary commutator infrastructure",
+    "origin": ".ultramath/smy5228ly/m1/PlancherelBesselMeanDecomposition.lean",
+    "verification": "Fresh 11-module salvage rebuild and 27 standard-only audits; no final mean or Fourier completion is claimed."
+  },
+  "PlancherelClippedTailAssembly.lean": {
+    "action": "added reviewed actual Plancherel energy-to-entropy bridge",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m1/PlancherelClippedTailAssembly.lean"
+  },
+  "PlancherelDefectGeneratingBase.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/PlancherelDefectGeneratingBase.lean"
+  },
+  "PlancherelDefectGeneratingSeries.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/PlancherelDefectGeneratingSeries.lean"
+  },
+  "PlancherelDefectTransport.lean": {
+    "action": "added reviewed countable BOO L-ensemble and exact law-identification criteria",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m1/src/PlancherelDefectTransport.lean"
+  },
+  "PlancherelEnergyMomentBound.lean": {
+    "action": "added reviewed actual Plancherel-energy second-moment and mean-transfer component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4nr60o/m1/PlancherelEnergyMomentBound.lean"
+  },
+  "PlancherelEnergySecondMoment.lean": {
+    "action": "added reviewed actual Plancherel-energy second-moment and mean-transfer component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4nr60o/m1/PlancherelEnergySecondMoment.lean"
+  },
+  "PlancherelEnergySecondMomentFinal.lean": {
+    "action": "added reviewed actual Plancherel-energy second-moment and mean-transfer component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4nr60o/m1/PlancherelEnergySecondMomentFinal.lean"
+  },
+  "PlancherelEnergyTailCapstone.lean": {
+    "action": "added reviewed actual Plancherel energy-to-entropy bridge",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m1/PlancherelEnergyTailCapstone.lean"
+  },
+  "PlancherelEntropyBridge.lean": {
+    "action": "added reviewed actual Plancherel energy-to-entropy bridge",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m1/PlancherelEntropyBridge.lean"
+  },
+  "PlancherelEntropyComparison.lean": {
+    "action": "added reviewed actual Plancherel energy-to-entropy bridge",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m1/PlancherelEntropyComparison.lean"
+  },
+  "PlancherelEntropyDePoissonization.lean": {
+    "action": "added reviewed actual Plancherel energy-to-entropy bridge",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m1/PlancherelEntropyDePoissonization.lean"
+  },
+  "PlancherelGoodEventFinal.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/PlancherelGoodEventFinal.lean"
+  },
+  "PlancherelGoodEventProbability.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/PlancherelGoodEventProbability.lean"
+  },
+  "PlancherelGoodEventTransport.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/PlancherelGoodEventTransport.lean"
+  },
+  "PlancherelLAtom.lean": {
+    "action": "added positive-t BOO atom and finite L-ensemble component",
+    "component": "BOO atom",
+    "origin": ".ultramath/smy48nxq8/m3/src/PlancherelLAtom.lean"
+  },
+  "PlancherelMayaLaw.lean": {
+    "action": "added",
+    "component": "plancherel",
+    "origin": ".ultramath/smy3zyau2/m2/src/PlancherelMayaLaw.lean"
+  },
+  "PlancherelRSK.lean": {
+    "action": "added",
+    "component": "side",
+    "origin": ".ultramath/smy42cgkx/m1/src/PlancherelRSK.lean"
+  },
+  "PlancherelRankLaw.lean": {
+    "action": "added reviewed actual Plancherel energy-to-entropy bridge",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4pb05r/m1/PlancherelRankLaw.lean"
+  },
+  "PlancherelRankLowerTail.lean": {
+    "action": "added reviewed Plancherel good-event transport and summable bad-probability component",
+    "component": "Plancherel entropy",
+    "origin": ".ultramath/smy4wqm3u/m1/src/PlancherelRankLowerTail.lean"
+  },
+  "PoissonBinomial.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonBinomial.lean"
+  },
+  "PoissonDiagonal.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonDiagonal.lean"
+  },
+  "PoissonHigherMoments.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonHigherMoments.lean"
+  },
+  "PoissonMeanDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonMeanDevelopment.lean"
+  },
+  "PoissonMoments.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonMoments.lean"
+  },
+  "PoissonizedDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonizedDevelopment.lean"
+  },
+  "PoissonizedEntropy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonizedEntropy.lean"
+  },
+  "PoissonizedMixture.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonizedMixture.lean"
+  },
+  "PoissonizedTailAssembly.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/PoissonizedTailAssembly.lean"
+  },
+  "ProfileEnergyBox.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ProfileEnergyBox.lean"
+  },
+  "ProjectionDeterminantalLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ProjectionDeterminantalLaw.lean"
+  },
+  "ProjectionStrongRayleigh.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ProjectionStrongRayleigh.lean"
+  },
+  "ProjectionTotalCount.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ProjectionTotalCount.lean"
+  },
+  "ProjectionVariance.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ProjectionVariance.lean"
+  },
+  "QuadraticIntegration.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/QuadraticIntegration.lean"
+  },
+  "QuadraticResidual.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/QuadraticResidual.lean"
+  },
+  "RSKColumns.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKColumns.lean"
+  },
+  "RSKInsert.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKInsert.lean"
+  },
+  "RSKMap.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKMap.lean"
+  },
+  "RSKPatience.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKPatience.lean"
+  },
+  "RSKRow.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKRow.lean"
+  },
+  "RSKRun.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKRun.lean"
+  },
+  "RSKStandard.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKStandard.lean"
+  },
+  "RSKUnconditional.lean": {
+    "action": "added actual RSK and unconditional side-length component",
+    "component": "RSK",
+    "origin": ".ultramath/smy455ewt/m2/src/RSKUnconditional.lean"
+  },
+  "RandomizedRounding.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RandomizedRounding.lean"
+  },
+  "RandomizedRoundingDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RandomizedRoundingDevelopment.lean"
+  },
+  "RankComponentStability.lean": {
+    "action": "added reviewed rank-conditional CNA and actual Bessel-window concentration",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4z3tw3/m1/src/RankComponentStability.lean"
+  },
+  "RankConditionPolynomial.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/RankConditionPolynomial.lean"
+  },
+  "RankConditionalCNAComplete.lean": {
+    "action": "added reviewed rank-conditional CNA and actual Bessel-window concentration",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4z3tw3/m1/src/RankConditionalCNAComplete.lean"
+  },
+  "RankConditionalConcentration.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/RankConditionalConcentration.lean"
+  },
+  "RankCovering.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/RankCovering.lean"
+  },
+  "RankDecomposition.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RankDecomposition.lean"
+  },
+  "RankMGF.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/RankMGF.lean"
+  },
+  "RankOneCNA.lean": {
+    "action": "added homogeneous CNA and rank-one covering component",
+    "component": "CNA covering",
+    "origin": ".ultramath/smy4iwu7w/m1/src/RankOneCNA.lean"
+  },
+  "RankOneConcentration.lean": {
+    "action": "added homogeneous CNA and rank-one covering component",
+    "component": "CNA covering",
+    "origin": ".ultramath/smy4iwu7w/m1/src/RankOneConcentration.lean"
+  },
+  "RankSupport.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "adaptation": "Renamed only BOO bernoulliWeight references to integrated bernoulliSubsetWeight API; preserved Phase 7 declaration names and statements at the PMF/count level.",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/RankSupport.lean"
+  },
+  "RankTower.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/RankTower.lean"
+  },
+  "RayleighConditioning.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/RayleighConditioning.lean"
+  },
+  "RayleighPairwise.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/RayleighPairwise.lean"
+  },
+  "RealCharacterTableConstructor.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RealCharacterTableConstructor.lean"
+  },
+  "RealRooted/AffineLineRestriction.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/AffineLineRestriction.lean"
+  },
+  "RealRooted/Basic.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Basic.lean"
+  },
+  "RealRooted/Basic/Coefficients.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Basic/Coefficients.lean"
+  },
+  "RealRooted/Basic/IntervalInequalities.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Basic/IntervalInequalities.lean"
+  },
+  "RealRooted/Basic/PolynomialFacts.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Basic/PolynomialFacts.lean"
+  },
+  "RealRooted/Basic/ProperPosition.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Basic/ProperPosition.lean"
+  },
+  "RealRooted/Basic/RootLists.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Basic/RootLists.lean"
+  },
+  "RealRooted/BorceaBranden/Applications/HomogenizeStable.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/BorceaBranden/Applications/HomogenizeStable.lean"
+  },
+  "RealRooted/HomogeneousComponentStability.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/HomogeneousComponentStability.lean"
+  },
+  "RealRooted/HomogeneousStability.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/HomogeneousStability.lean"
+  },
+  "RealRooted/Hyperbolicity.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Hyperbolicity.lean"
+  },
+  "RealRooted/LiebSokalOperator.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/LiebSokalOperator.lean"
+  },
+  "RealRooted/LiebSokalPointwise.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/LiebSokalPointwise.lean"
+  },
+  "RealRooted/Linear.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Linear.lean"
+  },
+  "RealRooted/Mathlib/Algebra/MvPolynomial/Equiv.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/MvPolynomial/Equiv.lean"
+  },
+  "RealRooted/Mathlib/Algebra/MvPolynomial/EvalOnVars.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/MvPolynomial/EvalOnVars.lean"
+  },
+  "RealRooted/Mathlib/Algebra/MvPolynomial/Homogenize.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/MvPolynomial/Homogenize.lean"
+  },
+  "RealRooted/Mathlib/Algebra/MvPolynomial/Nonnegative.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/MvPolynomial/Nonnegative.lean"
+  },
+  "RealRooted/Mathlib/Algebra/MvPolynomial/PDeriv.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/MvPolynomial/PDeriv.lean"
+  },
+  "RealRooted/Mathlib/Algebra/MvPolynomial/Specialize.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/MvPolynomial/Specialize.lean"
+  },
+  "RealRooted/Mathlib/Algebra/Polynomial/Degree/Operations.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/Polynomial/Degree/Operations.lean"
+  },
+  "RealRooted/Mathlib/Algebra/Polynomial/Eval/Defs.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/Polynomial/Eval/Defs.lean"
+  },
+  "RealRooted/Mathlib/Algebra/Polynomial/Homogenize.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/Polynomial/Homogenize.lean"
+  },
+  "RealRooted/Mathlib/Algebra/Polynomial/Roots.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/Polynomial/Roots.lean"
+  },
+  "RealRooted/Mathlib/Algebra/Polynomial/Splits.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Algebra/Polynomial/Splits.lean"
+  },
+  "RealRooted/Mathlib/Analysis/Complex/OpenMapping.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Analysis/Complex/OpenMapping.lean"
+  },
+  "RealRooted/Mathlib/Analysis/Normed/Field/Approximation.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Analysis/Normed/Field/Approximation.lean"
+  },
+  "RealRooted/Mathlib/Data/List/Interleave.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Data/List/Interleave.lean"
+  },
+  "RealRooted/Mathlib/Data/Nat/Cast/Basic.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Data/Nat/Cast/Basic.lean"
+  },
+  "RealRooted/Mathlib/Data/Nat/Choose/Cast.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/Data/Nat/Choose/Cast.lean"
+  },
+  "RealRooted/Mathlib/RingTheory/MvPolynomial/EulerIdentity.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/RingTheory/MvPolynomial/EulerIdentity.lean"
+  },
+  "RealRooted/Mathlib/RingTheory/MvPolynomial/Homogeneous.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/RingTheory/MvPolynomial/Homogeneous.lean"
+  },
+  "RealRooted/Mathlib/RingTheory/MvPolynomial/Hyperbolic.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/RingTheory/MvPolynomial/Hyperbolic.lean"
+  },
+  "RealRooted/Mathlib/RingTheory/MvPolynomial/Symmetric.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Mathlib/RingTheory/MvPolynomial/Symmetric.lean"
+  },
+  "RealRooted/Multiaffine.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/Multiaffine.lean"
+  },
+  "RealRooted/MultivariateStability.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/MultivariateStability.lean"
+  },
+  "RealRooted/RootContinuity.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/RootContinuity.lean"
+  },
+  "RealRooted/RootCountFinite.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/RealRooted/RootCountFinite.lean"
+  },
+  "RealRootedPolynomial.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RealRootedPolynomial.lean"
+  },
+  "RectangularSkewMinor.lean": {
+    "action": "added reviewed positive-t BOO finite-dimensional and full-law identification",
+    "component": "BOO full law",
+    "origin": ".ultramath/smy4shndf/m2/RectangularSkewMinor.lean"
+  },
+  "ReferenceAsymptotics.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ReferenceAsymptotics.lean"
+  },
+  "ReferenceDifferenceFourier.lean": {
+    "action": "added reviewed salvaged Bessel mean-asymptotic and correlation component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4t9nbe/m1/ReferenceDifferenceFourier.lean"
+  },
+  "ReferenceDiscrepancy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ReferenceDiscrepancy.lean"
+  },
+  "ReferenceEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ReferenceEnergy.lean"
+  },
+  "ReferenceEnergyAsymptotic.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ReferenceEnergyAsymptotic.lean"
+  },
+  "ReferenceEnergyFinal.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ReferenceEnergyFinal.lean"
+  },
+  "ReferenceIntegrals.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ReferenceIntegrals.lean"
+  },
+  "ReferencePosition.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/ReferencePosition.lean"
+  },
+  "ReferenceRoundingDevelopment.lean": {
+    "action": "added accepted reference-rounding/quadratic-energy component",
+    "component": "reference rounding",
+    "origin": ".ultramath/smy42cgkx/m5/src/ReferenceRoundingDevelopment.lean"
+  },
+  "ReferenceSums.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ReferenceSums.lean"
+  },
+  "RemovableCornerIntegral.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RemovableCornerIntegral.lean"
+  },
+  "ResidualWindowCount.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ResidualWindowCount.lean"
+  },
+  "RoundedTableauInformation.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/RoundedTableauInformation.lean"
+  },
+  "Rounding.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/Rounding.lean"
+  },
+  "RoundingBounds.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RoundingBounds.lean"
+  },
+  "RoundingDevelopment.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RoundingDevelopment.lean"
+  },
+  "RoundingError.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RoundingError.lean"
+  },
+  "RowHookProduct.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/RowHookProduct.lean"
+  },
+  "SaxlAcceptedInterface.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlAcceptedInterface.lean"
+  },
+  "SaxlBasic.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlBasic.lean"
+  },
+  "SaxlCornerRestriction.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlCornerRestriction.lean"
+  },
+  "SaxlDegreeBounds.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlDegreeBounds.lean"
+  },
+  "SaxlModel.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlModel.lean"
+  },
+  "SaxlPieriRestriction.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlPieriRestriction.lean"
+  },
+  "SaxlPolytabloid.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlPolytabloid.lean"
+  },
+  "SaxlShapeRigidity.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlShapeRigidity.lean"
+  },
+  "SaxlSliceEquivalence.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlSliceEquivalence.lean"
+  },
+  "SaxlSpechtClassification.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlSpechtClassification.lean"
+  },
+  "SaxlSpechtDuality.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlSpechtDuality.lean"
+  },
+  "SaxlSpechtSubmodule.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlSpechtSubmodule.lean"
+  },
+  "SaxlStandardIndependence.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlStandardIndependence.lean"
+  },
+  "SaxlWordTabloid.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SaxlWordTabloid.lean"
+  },
+  "SideLength.lean": {
+    "action": "added",
+    "component": "side",
+    "origin": ".ultramath/smy42cgkx/m1/src/SideLength.lean"
+  },
+  "SideLengthDevelopment.lean": {
+    "action": "added",
+    "component": "side",
+    "origin": ".ultramath/smy42cgkx/m1/src/SideLengthDevelopment.lean"
+  },
+  "SineEntropySeries.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SineEntropySeries.lean"
+  },
+  "SineInterval.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SineInterval.lean"
+  },
+  "SingularBounds.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SingularBounds.lean"
+  },
+  "SpechtCornerBranching.lean": {
+    "action": "added",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/SpechtCornerBranching.lean"
+  },
+  "SpechtDegreeInterface.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtDegreeInterface.lean"
+  },
+  "SpechtDegreeSumSquares.lean": {
+    "action": "added",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/SpechtDegreeSumSquares.lean"
+  },
+  "SpechtDevelopment.lean": {
+    "action": "merged root; retained SaxlCornerRestriction and SaxlDegreeBounds exports",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/SpechtDevelopment.lean",
+    "override_note": "Retained full standard-basis/corner-Pieri root; reference-rounding umbrella imports only its needed established base API."
+  },
+  "SpechtExtremeNonisomorphism.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtExtremeNonisomorphism.lean"
+  },
+  "SpechtExtremes.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtExtremes.lean"
+  },
+  "SpechtModule.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtModule.lean"
+  },
+  "SpechtNondegenerate.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtNondegenerate.lean"
+  },
+  "SpechtRankOne.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtRankOne.lean"
+  },
+  "SpechtRankTransport.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtRankTransport.lean"
+  },
+  "SpechtStandardBasis.lean": {
+    "action": "added",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/SpechtStandardBasis.lean"
+  },
+  "SpechtStandardIndependence.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtStandardIndependence.lean"
+  },
+  "SpechtStandardTableaux.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SpechtStandardTableaux.lean"
+  },
+  "StableBasic.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/StableBasic.lean"
+  },
+  "StableDerivative.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/StableDerivative.lean"
+  },
+  "StableHurwitz.lean": {
+    "action": "added reviewed nonzero iterated Option-derivative closure",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4wwqv1/m1/StableHurwitz.lean"
+  },
+  "StableLeading.lean": {
+    "action": "added reviewed nonzero iterated Option-derivative closure",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4wwqv1/m1/StableLeading.lean"
+  },
+  "StableOption.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/StableOption.lean"
+  },
+  "StableOptionHomogenization.lean": {
+    "action": "added reviewed stable Option-homogenization and RealRooted analytic closure",
+    "component": "strong Rayleigh and covering",
+    "license_note": "RealRooted vendored under Apache-2.0; exact revisions and compatibility edits documented in VENDOR_PROVENANCE.md; REALROOTED-LICENSE.txt retained.",
+    "origin": ".ultramath/smy4wwqv1/m2/src/StableOptionHomogenization.lean"
+  },
+  "StablePDeriv.lean": {
+    "action": "added reviewed nonzero iterated Option-derivative closure",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4wwqv1/m1/StablePDeriv.lean"
+  },
+  "StableReverse.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/StableReverse.lean"
+  },
+  "StableScaling.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/StableScaling.lean"
+  },
+  "StableUniform.lean": {
+    "action": "added reviewed nonzero iterated Option-derivative closure",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4wwqv1/m1/StableUniform.lean"
+  },
+  "StandardTableau.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/StandardTableau.lean"
+  },
+  "StandardTableauCongr.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/StandardTableauCongr.lean"
+  },
+  "StandardTableauSumSquares.lean": {
+    "action": "added",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/StandardTableauSumSquares.lean"
+  },
+  "StationaryPhaseCore.lean": {
+    "action": "added reviewed leading Bessel stationary-phase and weighted-sum component",
+    "component": "Bessel mean asymptotics",
+    "origin": ".ultramath/smy4nr60o/m2/StationaryPhaseCore.lean"
+  },
+  "StrongRayleigh.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/StrongRayleigh.lean"
+  },
+  "StrongRayleighRankMGF.lean": {
+    "action": "added accepted nonlinear rank/covering component",
+    "adaptation": "Renamed only BOO bernoulliWeight references to integrated bernoulliSubsetWeight API; preserved Phase 7 declaration names and statements at the PMF/count level.",
+    "component": "concentration",
+    "origin": ".ultramath/smy42cgkx/m3/src/StrongRayleighRankMGF.lean"
+  },
+  "SturmianCharacterization.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SturmianCharacterization.lean"
+  },
+  "SturmianDynamics.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SturmianDynamics.lean"
+  },
+  "SturmianFiberIdentification.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SturmianFiberIdentification.lean"
+  },
+  "SturmianHookProbability.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SturmianHookProbability.lean"
+  },
+  "SturmianLaw.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SturmianLaw.lean"
+  },
+  "SturmianUniqueness.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SturmianUniqueness.lean"
+  },
+  "SymmetricClassTail.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricClassTail.lean"
+  },
+  "SymmetricClasses.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricClasses.lean"
+  },
+  "SymmetricFDRep.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricFDRep.lean"
+  },
+  "SymmetricGroupTable2.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricGroupTable2.lean"
+  },
+  "SymmetricKronecker.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricKronecker.lean"
+  },
+  "SymmetricKroneckerAssembly.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricKroneckerAssembly.lean"
+  },
+  "SymmetricPartitionCharacterTable.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricPartitionCharacterTable.lean"
+  },
+  "SymmetricRealCharacterTable.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/SymmetricRealCharacterTable.lean"
+  },
+  "TableauModules.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TableauModules.lean"
+  },
+  "TailCovering.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/TailCovering.lean"
+  },
+  "ThresholdEnergy.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/ThresholdEnergy.lean"
+  },
+  "ThresholdPosition.lean": {
+    "action": "added actual threshold-rounded partition and maximal-degree lower bound",
+    "component": "rounded partition",
+    "origin": ".ultramath/smy48nxq8/m2/src/ThresholdPosition.lean"
+  },
+  "TorusChange.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TorusChange.lean"
+  },
+  "TotalCount.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TotalCount.lean"
+  },
+  "TotalCountBernstein.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TotalCountBernstein.lean"
+  },
+  "TotalCountChernoff.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TotalCountChernoff.lean"
+  },
+  "TotalCountPushforward.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TotalCountPushforward.lean"
+  },
+  "TrivialCharacterTable.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TrivialCharacterTable.lean"
+  },
+  "TypicalKroneckerError.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/TypicalKroneckerError.lean"
+  },
+  "UnconditionedCNA.lean": {
+    "action": "added reviewed ordered-configuration CNA concentration and tail-covering component",
+    "component": "higher-rank covering",
+    "origin": ".ultramath/smy4l7zbu/m1/src/UnconditionedCNA.lean"
+  },
+  "UniformFirstVariation.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/UniformFirstVariation.lean"
+  },
+  "UniformPermutation.lean": {
+    "action": "added",
+    "component": "side",
+    "origin": ".ultramath/smy42cgkx/m1/src/UniformPermutation.lean"
+  },
+  "UpdatedCoverage.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/UpdatedCoverage.lean"
+  },
+  "UpdatedIntegration.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/UpdatedIntegration.lean"
+  },
+  "VarianceBernstein.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/VarianceBernstein.lean"
+  },
+  "VariationEnergy.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/VariationEnergy.lean"
+  },
+  "WedderburnRepresentations.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/WedderburnRepresentations.lean"
+  },
+  "WeightFederMihail.lean": {
+    "action": "added reviewed finite homogeneous Feder-Mihail/pairwise-NA component",
+    "component": "strong Rayleigh and covering",
+    "license_note": "Proof architecture adapted from Apache-2.0 aviadr1/game-theory-lean commit d55d8a2b72aa2988145b0b67094228f0443f0fe7; substantially rewritten for Finset configurations. See THIRD_PARTY_LICENSE.txt and worker PROVENANCE.md.",
+    "origin": ".ultramath/smy4pjbd7/m1/WeightFederMihail.lean"
+  },
+  "WeightFederMihailPMF.lean": {
+    "action": "added reviewed finite homogeneous Feder-Mihail/pairwise-NA component",
+    "component": "strong Rayleigh and covering",
+    "license_note": "Proof architecture adapted from Apache-2.0 aviadr1/game-theory-lean commit d55d8a2b72aa2988145b0b67094228f0443f0fe7; substantially rewritten for Finset configurations. See THIRD_PARTY_LICENSE.txt and worker PROVENANCE.md.",
+    "origin": ".ultramath/smy4pjbd7/m1/WeightFederMihailPMF.lean"
+  },
+  "WeightPairwiseNA.lean": {
+    "action": "added reviewed finite homogeneous Feder-Mihail/pairwise-NA component",
+    "component": "strong Rayleigh and covering",
+    "license_note": "Proof architecture adapted from Apache-2.0 aviadr1/game-theory-lean commit d55d8a2b72aa2988145b0b67094228f0443f0fe7; substantially rewritten for Finset configurations. See THIRD_PARTY_LICENSE.txt and worker PROVENANCE.md.",
+    "origin": ".ultramath/smy4pjbd7/m1/WeightPairwiseNA.lean"
+  },
+  "WeightPairwiseNAIntegration.lean": {
+    "action": "added reviewed finite homogeneous Feder-Mihail/pairwise-NA component",
+    "component": "strong Rayleigh and covering",
+    "license_note": "Proof architecture adapted from Apache-2.0 aviadr1/game-theory-lean commit d55d8a2b72aa2988145b0b67094228f0443f0fe7; substantially rewritten for Finset configurations. See THIRD_PARTY_LICENSE.txt and worker PROVENANCE.md.",
+    "origin": ".ultramath/smy4pjbd7/m1/WeightPairwiseNAIntegration.lean"
+  },
+  "WeightPinRayleigh.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/WeightPinRayleigh.lean"
+  },
+  "WeightRayleigh.lean": {
+    "action": "added reviewed normalized adjacent-rank stability and downstream SR-covering component",
+    "component": "strong Rayleigh and covering",
+    "origin": ".ultramath/smy4rb81k/m1/src/WeightRayleigh.lean"
+  },
+  "YoungAddCorner.lean": {
+    "action": "added",
+    "component": "specht",
+    "origin": ".ultramath/smy42cgkx/m2/src/YoungAddCorner.lean"
+  },
+  "YoungCorners.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/YoungCorners.lean"
+  },
+  "YoungTableauAction.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/YoungTableauAction.lean"
+  },
+  "ZetaArcsine.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ZetaArcsine.lean"
+  },
+  "ZetaTailBound.lean": {
+    "action": "copied",
+    "origin": ".ultramath/smy42cgkx/m6/src/.ultramath/smy42cgkx/m6/src/ZetaTailBound.lean"
+  }
+}

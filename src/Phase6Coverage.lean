@@ -1,0 +1,48 @@
+import LargestTypicalDegreesPhase6
+
+/-!
+# Phase 6 compiled coverage and remaining-input index
+
+These commands check the actual integrated declarations. They do not assert any
+of the still-missing mathematical inputs.
+-/
+
+open LargestTypicalDegrees
+open LargestTypicalDegrees.Concentration
+
+-- Hardy--Ramanujan is now unconditional, and the capstones have no `hP` field.
+#check HardyRamanujan.hardyRamanujan_log_pcount
+#check LargestTypicalDegrees.hardy_ramanujan_log_partitionCount
+#check LargestTypicalDegrees.Phase6MainInputs
+#check LargestTypicalDegrees.Phase6MainInputs.degree_eq_standardTableau
+#check LargestTypicalDegrees.Phase6MainInputs.maximal_degree_asymptotic
+#check LargestTypicalDegrees.Phase6MainInputs.entropy_tail
+#check LargestTypicalDegrees.Phase6MainInputs.toStandardTableauMainInputs
+#check LargestTypicalDegrees.maximal_kronecker_asymptotic_symmetric_of_phase6_standardTableau
+#check LargestTypicalDegrees.kronecker_asymptotic_of_phase6MainInputs
+
+-- Actual finite/infinite BOO Bessel laws; no Plancherel identification is claimed.
+#check LargestTypicalDegrees.Concentration.contractionPMF
+#check LargestTypicalDegrees.besselWindowPMF
+#check LargestTypicalDegrees.hasProjectionGenerating_besselWindow
+#check LargestTypicalDegrees.besselInfiniteVolumeMeasure
+#check LargestTypicalDegrees.isProjectiveLimit_besselInfiniteVolumeMeasure
+#check LargestTypicalDegrees.measure_eq_besselInfiniteVolumeMeasure_of_isProjectiveLimit
+
+-- Genuine word-space Specht classification and nonzero corner-Pieri maps.
+#check LargestTypicalDegrees.acceptedSaxlTableau_isIrreducible
+#check LargestTypicalDegrees.nonempty_acceptedSaxl_equiv_iff
+#check LargestTypicalDegrees.irreducible_equiv_acceptedSaxl
+#check LargestTypicalDegrees.irreducible_finrank_eq_acceptedSaxl
+#check LargestTypicalDegrees.nonzero_cornerPieri
+#check LargestTypicalDegrees.CornerBranchingSystem
+
+-- Entropy tools and their still-explicit model-dependent interfaces.
+#check LargestTypicalDegrees.Concentration.OneStepConditionalCover
+#check LargestTypicalDegrees.Concentration.measureReal_abs_condExp_terminal_sub_initial_le_exp_of_cover_two
+#check LargestTypicalDegrees.Concentration.eval_exp_mul_exp_neg_mul_poissonMean_le
+#check LargestTypicalDegrees.Poissonized.ae_tendsto_entropy_of_exp_neg_log_sq_add_inv_pow_bound
+#check LargestTypicalDegrees.StandardTableauEntropyTail
+
+-- The central weak-local statement remains a hypothesis of this conditional theorem.
+#check LargestTypicalDegrees.tendsto_hookCount_div_of_central_empirical

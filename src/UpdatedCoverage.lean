@@ -1,0 +1,43 @@
+import UpdatedIntegration
+
+/-! Representative types in the updated integration.  These are checks, not
+new mathematical assertions.  In particular the dimension proposition and all
+central count/marginal hypotheses remain visible. -/
+
+-- Standard-polytabloid independence and actual model equivalence (not spanning).
+#check LargestTypicalDegrees.standardPolytabloid_linearIndependent
+#check LargestTypicalDegrees.finrank_standardPolytabloidSpan
+#check LargestTypicalDegrees.wordSliceSpechtEquiv
+#check LargestTypicalDegrees.finrank_wordSpecht_eq_sliceSpecht_general
+#check LargestTypicalDegrees.partitionStandardTableauCount_le_finrank_acceptedSaxl
+#check LargestTypicalDegrees.AcceptedSaxlDimensionFormula
+
+-- Canonical Wedderburn/Specht labels and their explicitly conditional degree corollary.
+#check LargestTypicalDegrees.CompleteFDRepData.rep_equiv_acceptedSaxl
+#check LargestTypicalDegrees.symmetricRealCharacterTable_degree_eq_acceptedSaxl_finrank
+#check LargestTypicalDegrees.symmetricPartitionTable_coeff_eq_acceptedSaxl_kronecker
+#check LargestTypicalDegrees.acceptedSaxlDimensionFormula_iff_wedderburn_degree
+#check LargestTypicalDegrees.canonicalSymmetricSaxlPartitionTable_degree_of_dimension
+
+-- Finite total-count stability, PMF law and concentration (not general covering).
+#check LargestTypicalDegrees.Concentration.Phase6.strongRayleighRealPolynomial_contractionPMF
+#check LargestTypicalDegrees.Concentration.Phase6.rootBernoulliCountPMF_eq_totalCountPMF
+#check LargestTypicalDegrees.Concentration.Phase6.measureReal_abs_totalCountPMF_le_two_mul_bernstein
+#check LargestTypicalDegrees.Concentration.Phase6.totalCountPMF_besselWindow_rankDecomposition
+#check LargestTypicalDegrees.Concentration.OneStepConditionalCover
+
+-- General global H^(1/2) estimates (not the coefficient-specific final assembly).
+#check LargestTypicalDegrees.abs_cumulativeDiscrepancy_le
+#check LargestTypicalDegrees.abs_sum_mul_shift_le_two_div_pi
+#check LargestTypicalDegrees.hHalfEnergy_le_variation_support
+
+-- Conditional central limit, with position/bad-window/exterior inputs in its type.
+#check LargestTypicalDegrees.tendsto_centralEmpiricalLaw_binaryHookEvent_of_counts
+#check LargestTypicalDegrees.tendsto_centralMayaHookStarts_of_counts
+#check LargestTypicalDegrees.tendsto_hookCount_div_of_central_empirical
+
+-- Truthful remaining paper-wide input structure and Hardy--Ramanujan theorem.
+#check LargestTypicalDegrees.Phase6MainInputs
+#check LargestTypicalDegrees.Phase6MainInputs.toStandardTableauMainInputs
+#check LargestTypicalDegrees.kronecker_asymptotic_of_phase6MainInputs
+#check LargestTypicalDegrees.hardy_ramanujan_log_partitionCount

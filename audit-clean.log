@@ -1,0 +1,1860 @@
+'LargestTypicalDegrees.standard_column_orbit_key_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.standardPolytabloid_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.standardSpechtVector_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.finrank_standardPolytabloidSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.wordTabloidMap_wordRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.wordTabloidMap_polytabloid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.wordStandardSpechtVector_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.finrank_wordStandardPolytabloidSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.standardTableauCount_le_finrank_wordSpecht_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.wordSliceSpechtEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.finrank_wordSpecht_eq_sliceSpecht_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_forward_node_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.removeCorner_addCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.addCorner_removeCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.pairProduct_update_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.frobeniusValue_addCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.frobeniusValue_eq_sum_addCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.standardTableauCount_mul_add_one_eq_sum_addCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.cornerAddRemoveEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.sum_standardTableauCount_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.sum_partitionStandardTableauCount_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.Saxl.sum_specht_finrank_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.partitionStandardTableauCount_eq_finrank_acceptedSaxl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.finrank_spechtSubmodule_eq_standardTableauCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.finrank_wordSpecht_eq_standardTableauCount_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.standardSpechtVector_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.standardSpechtBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.standardPolytabloidSpan_eq_spechtSubmodule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.polytabloid_mem_standardPolytabloidSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.wordStandardSpechtVector_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.wordStandardSpechtBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.irreducible_finrank_eq_partitionStandardTableauCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.spechtEmptyLinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.spechtCornerBranchingLinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.spechtCornerBranchingSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.SideLength.IncreasingTuple.card_increasingTuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.card_extensionFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.SideLength.card_fixedIncreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.SideLength.HasIncreasingSubsequence.card_bad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.HasIncreasingSubsequence.uniform_bad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.HasIncreasingSubsequence.uniform_bad_le_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.choose_div_factorial_le_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.uniformPermutation_bad_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.uniformPermutation_bad_real_le_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelWeight_eq_exp_neg_information' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelColTail_eq_rowTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.factorial_row0_le_hookProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelWeight_le_of_le_col0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelRowTail_eq_uniform_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelRowTail_le_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelColTail_le_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.sum_standardTableauCount_sq_of_rsk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.sum_plancherelWeight_of_rsk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.sideLength_of_rsk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.SideLength.max_sideLength_of_rsk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_gridAverage_sub_scale_intervalIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tendsto_positionLaw_centralEmpiricalLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.floor_ceil_eq_of_integerDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.eventually_floor_ceil_referenceWindowMean_arcsineDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.centralResidualEnergy_le_residualWindowEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tendsto_centralBadWindowFraction_arcsine_of_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.centralRightBadFraction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.centralLeftBadFraction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tendsto_centralRightBadFraction_of_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tendsto_centralLeftBadFraction_of_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tendsto_centralMayaHookStarts_of_residualEnergy_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tendsto_centralMayaHookStarts_of_windowEnergy_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.exists_centralWeakLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.exists_centralEmpiricalWeakLimit_of_residualEnergy_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.sum_diagramPlancherelWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.diagramPlancherelPMF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonizedPlancherelPMF_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonizedPlancherelPMF_apply_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.diagramPlancherelWeight_eq_spechtFinrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.mayaBool_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.allMaya_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonizedPlancherelMayaPMF_apply_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.map_fst_poissonizedPlancherelPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.support_poissonizedPlancherelPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.support_poissonizedPlancherelMayaPMF_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.isOrdinaryMaya_mayaBool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.measure_isOrdinaryMaya' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.ae_isOrdinaryMaya' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonizedPlancherelMayaPMF_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselJ_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselProjectionX_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselWindowPMF_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselInfiniteVolumeMeasure_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonizedPlancherelMaya_toMeasure_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelMaya_toMeasure_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasPaperBesselFiniteDimensionalLaws_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselInfinite_particle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselInfinite_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.summable_besselTriangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.summable_besselProjectionX_natDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.one_sub_besselProjectionX_negSucc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.summable_besselDefectProbability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.ae_finite_mayaPerturbation_bessel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelMaya_toMeasure_of_finiteDimensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.ae_isOrdinaryMaya_bessel_of_finiteDimensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_integral_cexp_le_of_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_deriv_ge_mul_abs_sub_of_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_integral_cexp_le_of_concave_bandwidth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_integral_cexp_le_eight_div_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_integral_besselPhase_zero_pi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselPhase_full_le_two_zero_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_zero_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_of_order_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJ_two_mul_le_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_neg_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_integral_besselPhase_below_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_below_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_below_edge_fourth_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_below_edge_of_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.norm_besselJ_zero_sub_poissonArgument_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.norm_besselJ_zero_sq_sub_poissonArgument_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.integral_profileIntegrand_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.integral_profileIntegrand_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.integral_profileIntegrand_neg_five_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.integral_profileIntegrand_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.integral_profileIntegrand_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.acceptedSaxlDimensionFormula_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.canonicalSymmetricSaxlPartitionTable_degree_eq_standardTableau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.maximal_degree_asymptotic_of_canonicalMainInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.almostSurePlancherelEntropy_of_canonicalMainInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.maximal_kronecker_asymptotic_of_canonicalMainInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.kronecker_asymptotic_of_canonicalMainInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.diagramPlancherelWeight_eq_standardTableauCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonizedPlancherelPMF_apply_standardTableauCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.binaryCenteredMGF_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.rankExpectation_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.mgf_rank_totalCountPMF_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_rank_totalCountPMF_ge_le_bernstein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_abs_rank_totalCountPMF_le_two_mul_bernstein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.abs_integral_sub_integral_le_of_PMFCovering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.abs_rankConditionalMean_succ_sub_le_of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.hasRankMass_independent_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.rankSupportContiguous_of_strongRayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.abs_extendRankFunction_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.integral_condition_one_le_condition_zero_of_negativeAssociation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.pmfCovering_of_orderCoupling_of_fixedRanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.integral_extendedRankConditionalMean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.mgf_extendedRankConditionalMean_centered_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_extendedRankConditionalMean_centered_ge_le_bernstein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_abs_extendedRankConditionalMean_le_two_mul_bernstein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_condExp_terminal_sub_initial_le_exp_of_cover_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_residual_cardCondition_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_residualSet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_largeDeviation_le_three_mul_exp_of_coverData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.measureReal_largeDeviation_contraction_le_three_mul_exp_of_coverData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.arcsineWindowMean_eq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.arcsineWindowMean_endpoint_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.antitone_arcsineWindowMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_abs_arcsineWindowMean_roundingQ_sub_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_tsum_scaledArcsineSample_sub_mul_profileA_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_tsum_roundingQ_arcsineWindowMean_sub_mul_profileA_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.summable_hookCoeff_mul_sturmianProfileA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sturmianWeightedProfile_tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_weighted_arcsineWindowMean_sub_fullProfile_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_arcsineLinearCoefficient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.totalVariation_arcsineLinearCoefficient_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.totalVariation_arcsineLinearCoefficientCutoff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tsum_abs_arcsineLinearCoefficientCutoff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hHalfEnergy_arcsineLinearCoefficientCutoff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hHalfEnergy_arcsineLinearCoefficientCutoff_symmetric_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_arcsineLinearCoefficient_mul_shift_le_of_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_sum_range_arcsineLinearCoefficient_mul_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasFiniteSupport_intervalSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_roundingS_arcsineWindowMean_mul_intervalSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.weighted_tsum_roundingS_arcsineWindowMean_mul_intervalSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.weighted_intervalSum_sq_eq_reference_add_linear_add_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.arcsine_truncated_intervalEnergy_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.strictAntiOn_arcsineWindowMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_arcsine_roundingResidual_le_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.weighted_arcsine_roundingResidual_le_four_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_supportBox_arcsineLinearCoefficient_mul_le_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_arcsine_truncated_roundedEnergy_sub_fullProfile_le_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.intervalEnergy_le_two_support_mul_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_eq_range_add_tail_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.intervalEnergy_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.totalIntervalEnergy_eq_truncated_add_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_arcsine_full_roundedEnergy_sub_fullProfile_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_arcsine_full_roundedEnergy_sub_fullProfile_le_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_arcsine_full_roundedEnergy_sub_fullProfile_le_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.principalMinor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.variance_configCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.integral_chargeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.variance_chargeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.tendsto_variance_chargeWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.ae_chargeTotal_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.ae_isOrdinaryMaya_bessel_paper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.ae_isOrdinaryMaya_bessel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.RSK.bump' does not depend on any axioms
+'LargestTypicalDegrees.RSK.run_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.RSK.chain_run_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.RSK.chain_run_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.RSK.RowStandard.toStandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.RSK.firstRow_length_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.RSK.rskPair_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.RSK.rskEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.RSK.actualRSKFirstRowEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelRowTail_eq_uniform_bad_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelRowTail_le_exponential_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.plancherelColTail_le_exponential_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.sum_plancherelWeight_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.SideLength.sideLength_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.SideLength.max_sideLength_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase9.exists_supported_marginals_of_monotone_expectations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase9.pmfRelationCoupling_of_monotone_expectations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.pmfOrderCoupling_of_monotone_expectations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.pmfCovering_of_monotone_expectations_of_fixedRanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.pmfOrderCoupling_of_integral_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.pmfCovering_of_integral_monotone_of_fixedRanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase9.monotone_expectations_of_pmfRelationCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase9.pmfRelationCoupling_iff_monotone_expectations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.pmfOrderCoupling_iff_monotone_expectations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.exists_singleThresholdSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.sum_vacuum_sub_arcsineRoundedPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.arcsineRoundedEta_eq_zero_or_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.arcsineRoundedWindowCount_sub_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_arcsineRoundedWindowCount_sub_mean_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.arcsineRounded_vacuumResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_cumulativeDiscrepancy_arcsineRounded_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_arcsineRounded_totalIntervalEnergy_sub_fullProfile_le_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.eta_finiteMayaDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.card_finiteMayaDiagram_of_weighted_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.arcsineRoundedYoungDiagramOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.eta_arcsineRoundedYoungDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.card_arcsineRoundedYoungDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_arcsineRoundedYoungDiagram_totalIntervalEnergy_sub_fullProfile_le_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_truncPotential_mul_roundedPerturbation_eq_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_sum_truncPotential_mul_roundedPerturbation_le_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_tableauInformation_arcsineRoundedYoungDiagram_sub_main_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_tableauInformation_arcsineRoundedYoungDiagram_sub_main_le_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.arcsineRoundedPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.standardTableauDegree_arcsineRoundedPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.half_log_factorial_sub_maximalDegreeConstant_mul_scale_sub_error_le_log_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.half_log_factorial_sub_maximalDegreeConstant_mul_scale_sub_quarter_le_log_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_integral_sin_mul_cexp_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_integral_sin_mul_cexp_below_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselPrimeZ_two_mul_le_below_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasDerivAt_besselJZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselPrimeZ_two_mul_le_below_edge_of_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_integral_sin_mul_cexp_right_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_besselPrimeZ_two_mul_le_above_edge_of_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_besselPrimeZ_two_mul_le_away_edge_of_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_besselPrimeZ_two_mul_le_near_edge_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_besselPrimeZ_two_mul_le_local_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.cumulative_besselMeanProfile_sub_arcsineProfile_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_cumulative_besselMeanProfile_sub_arcsineProfile_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.hasProjectionGenerating_lEnsemble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.pmfMeasureReal_required_lEnsemble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.pmfMeasureReal_mixed_flipConfiguration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.pmfMeasureReal_required_besselDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.exists_gamma_of_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.hookProduct_mul_armVandermonde_mul_legVandermonde' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.standardTableauCount_div_factorial_eq_frobenius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.det_cauchyMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.det_booBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.maya_card_eq_durfeeSize_add_sum_arm_add_sum_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.det_booBaseCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.det_booLCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.principalMinor_booLSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.poissonizedPlancherelMayaPMF_apply_image_eq_booL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasSum_booLAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_booLAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.compProd_fiberKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.condExpKernel_ae_eq_fiberKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.condExpKernel_ae_eq_fiberPMF_toMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.ae_exists_mem_support_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.pmfTransportBound_mix_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.pmfTransportBound_mix_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.fiberPMF_eq_twoPoint_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.boolTwoStep_of_conditionalZeroOneCover' depends on axioms: [propext]
+'LargestTypicalDegrees.Concentration.Phase10.pmfTransportBound_of_conditionalZeroOneCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.pmfTransportBound_boolPrefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.oneStepConditionalCover_of_booleanSequentialCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.boolPrefixFiltration_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.boolPrefixFiltration_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase10.measureReal_abs_sub_mean_le_exp_of_booleanSequentialCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.pmf_filter_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.pmfOrderCoupling_siteAbsent_sitePresent_of_negativeAssociation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.pmfCovering_siteAbsent_sitePresent_of_negativeAssociation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.pmfRelationCoupling_zeroOneCover_of_erasedCovering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.pmfRelationCoupling_zeroOneCover_cylinder_of_CNA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.pmfTransportBound_zeroOne_cylinder_of_CNA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.negativeAssociation_of_rankAtMostOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.conditionalNegativeAssociation_of_rankAtMostOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.conditionalNegativeAssociation_rankOneConfigurationPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.pmfRelationCoupling_zeroOneCover_cylinder_rankOneConfigurationPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.oneStepConditionalCover_oneJump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.oneStepConditionalCover_oneJump_of_discrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.homogeneousCoverData_of_hasFixedRank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.strongRayleighRealPolynomial_rankOneConfigurationPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.adjacentRankCover_of_hasFixedRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.totalCountMean_of_hasFixedRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase12.measureReal_largeDeviation_rankOneConfigurationPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.actual_arcsine_truncated_intervalEnergy_lower_bound_discharged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hHalfEnergy_cumulativeDiscrepancy_arcsine_le_main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.actual_firstVariation_eq_exterior_add_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.arcsineExteriorEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.actual_totalIntervalEnergy_le_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.energy_and_height_of_self_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.actual_energy_and_height_bootstrapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.actual_tableauInformation_lower_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.actual_tableauInformation_lower_bootstrapped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.actual_tableauInformation_lower_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.eventually_globalSupportAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.eventual_lowInformation_global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.eventual_log_maxStandardTableauDegree_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.maximal_degree_asymptotic_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.canonical_maximal_degree_asymptotic_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.canonical_maximal_kronecker_asymptotic_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.canonicalMainInputs_of_entropy_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.actual_residual_le_information_excess_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.isLittleO_arcsineResidualEnergy_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.isLittleO_residualWindowEnergy_of_near_of_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.mayaCumulativeDiscrepancy_eq_cumulative_vacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.residualWindowEnergy_one_le_two_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.isLittleO_actualGlobalHeight_of_lowInformation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.isLittleO_residualWindowEnergy_one_of_lowInformation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.exists_nearMaximizer_centralCrystallization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tendsto_globalHookCount_of_nearMaximizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.nearMaximizer_analytic_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.exists_nearMaximizer_full_crystallization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.globalHookLimit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tendsto_removableCorners_of_nearMaximizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselPrimeZ_eq_pred_sub_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselJZ_two_mul_le_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselPrimeZ_two_mul_le_uniform_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselProjection_sq_le_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PoissonMean.Base2.sum_edgeRatioTerm_le_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PoissonMean.sum_edgeRatioWeight_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_besselProjection_sq_crossing_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_besselProjection_sq_crossing_le_log_of_subset_bulk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_besselProjection_sq_crossing_le_log_arbitrary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tsum_besselProjection_sq_crossing_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_besselProjectionX_sq_le_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselProjectionX_nat_add_diag_le_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.sum_farPositiveDefect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.sum_farNegativeDefect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.sum_besselDefect_outsideBulk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PoissonMean.sum_dyadicShellWeight2_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.roundedPartition_degree_asymptotic_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.maximal_degree_main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperMayaEnergy_sqrt_eq_rescaledMayaEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.abs_paperMayaEnergy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.map_rank_poissonizedPlancherel_toMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.integral_rank_sq_poissonizedPlancherel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.integral_rank_pow_four_poissonizedPlancherel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.rankedPaperMayaEnergy_sq_le_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.memLp_rankedPaperMayaEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.integral_rankedPaperMayaEnergy_sq_le_log_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.abs_integral_rankedPaperMayaEnergy_sub_le_of_good_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.abs_integral_rankedPaperMayaEnergy_sub_const_sub_le_of_good_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.integral_mono_of_pmfOrderCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.integral_eq_absent_add_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.pmfOrderCoupling_unconditioned_sitePresent_of_negativeAssociation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.pmfCovering_unconditioned_sitePresent_of_negativeAssociation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.map_insert_sitePresentLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.abs_sub_le_two_of_coversByOne_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.pmfTransportBound_unconditioned_present_of_negativeAssociation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.prefixRemainderEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.map_fiber_orderedPrefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.condExp_orderedConditionalMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.orderedConditionalMean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.orderedConditionalMean_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.abs_orderedConditionalMean_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.ae_abs_ordered_condExp_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.measureReal_sub_mean_le_exp_of_hasFixedRank_CNA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.measureReal_abs_sub_mean_le_exp_of_hasFixedRank_CNA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.homogeneousTailBound_of_rankCNA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.homogeneousTailBound_of_coverData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.measureReal_residual_cardCondition_zero_eq_zero_any' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.residual_fiber_le_of_tailBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.measureReal_residualSet_le_of_tailBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.measureReal_largeDeviation_le_three_mul_exp_of_tailBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase13.measureReal_largeDeviation_le_three_mul_exp_of_rankCNA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.diagramPlancherelPMF_eq_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.measurePreserving_partitionToAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.ae_fst_rankConditionalMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonMixture_rankConditionalMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.rankedPaperMayaEnergy_partitionToAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.stirlingDefect_le_entropyMargin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.poissonEnergyWindow_le_two_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.partitionToAll_entropyBad_subset_energyBad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.rankedEntropyBad_subset_energyBad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.measureReal_rankConditional_entropyBad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.standardTableauEntropyTail_of_poissonized_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.almostSurePlancherelEntropy_of_poissonized_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.standardTableauEntropyTail_of_cubic_poissonized_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.diagonal_log_sq_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.diagonal_inv_ten_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.standardTableauEntropyTail_of_paper_poissonized_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.almostSurePlancherelEntropy_of_paper_poissonized_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.measureReal_paperEnergyBadAt_le_of_clipped_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.diagonalScale_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperEnergyBadAt_diagonalScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.kronecker_asymptotic_of_paper_poissonized_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperEnergyBadAt_tail_diagonalScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.weight_law_of_total_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.weightFederMihail_full_na' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.negativeAssociation_of_weightFederMihailClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.weight_compare_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.weightCNA1_of_weightPairwiseClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.weightPairwiseNC_iff_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.negativeAssociation_of_weightPairwiseClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.negativeAssociation_of_pairwiseClass_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.betaSum_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_lommelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_lommelSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.hasSum_lommelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.hasSum_lommelSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.mul_tsum_booPositiveLommelTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselProjection_add_tsum_booNegativeResolventTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL_ofNat_ofNat_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL_negSucc_negSucc_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL_ofNat_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL_negSucc_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tsum_shiftedLommel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_expWeight_besselJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_mixed_K_mul_dotL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL_ofNat_negSucc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL_negSucc_ofNat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_mul_booL_sub_booL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.skewResolvent_one_sub_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.skewResolvent_row_sq_sum_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.skewResolvent_col_sq_sum_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_one_sub_booCorrelation_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_booLSite_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.booCorrelation_add_booL_mul_sub_booL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.isBigO_besselJ_zero_sub_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.isBigO_besselJ_one_sub_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.isBigO_besselT0_sub_div_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselJ_zero_leading_bigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselJ_one_leading_bigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselT0_sub_pi_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.shiftedResidual_re_im_bigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.fresnelImproper_eq_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.fresnelImproper_eq_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselT0_eq_weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_paperMayaEnergy_sub_reference_clipped_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_integral_rankedPaperMayaEnergy_sub_clippedReference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.arcsineExteriorPotentialSum_goodEventRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.clippedWindowEnergy_eq_truncatedIntervalEnergy_of_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_clippedWindowEnergy_startBox_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_clippedWindowEnergy_update_sub_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.besselWindowSpectralVariance_eq_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.besselWindowSpectralVariance_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_abs_independentBernoulliCount_sub_le_exp_bernstein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_abs_totalCountPMF_besselWindow_le_two_mul_log_bernstein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_besselAllIntervalGoodEvent_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.strongRayleighRealPolynomial_reverseAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.eval₂_pderiv_none_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.weightA_mul_weightD_le_weightB_mul_weightC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.leading_sub_nonneg_of_affine_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.rayleighNonnegative_condZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.rayleighNonnegative_condOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.weightPairwiseNC_of_rayleighNonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.negativeAssociation_of_strongRayleigh_fixedRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.strongRayleighRealPolynomial_normalizedAdjacentRankMixture_of_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.normalizedRankPolynomialOn_eq_cardCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase7.normalizedAdjacentRankMixture_eq_cardCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.configurationPolynomial_fairAdjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.negativeAssociation_fairAdjacent_of_normalized_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.integral_rankCondition_le_of_normalized_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.adjacentRankCover_of_normalized_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.normalizedAdjacentRankMixture_stable_of_bbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase16.adjacentRankCover_of_bblWeightedStability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.configurationGenerating_eq_sum_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.hasProjectionGenerating_flipConfiguration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.hasProjectionGenerating_pointwiseGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.hasProjectionGenerating_iff_required_eq_principalMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasProjectionGenerating_besselDefect_booCorrelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.rankedMayaDefects_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelDefectPMF_apply_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelMayaPMF_eq_map_flipVacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasPaperBesselFiniteDimensionalLaws_of_defectGenerating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelMaya_toMeasure_of_defectGenerating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.configurationGenerating_map_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelDefectGenerating_eq_atomSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasPaperBooDefectGenerating_iff_atomSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasPaperBooAtomSeries_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasPaperBooDefectGenerating_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.principalMinor_booLSite_eq_zero_of_signCard_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.signCard_eq_of_principalMinor_booLSite_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_flipVacuum_sub_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.mayaDefectSites_balancedMayaDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.exists_rankedMayaDefects_eq_of_mayaSignBalanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasSum_booFiniteSetAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.booFiniteSetPMF_eq_paperPlancherelDefectPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.configurationGenerating_booFiniteSetWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasBooFiniteSetGenerating_iff_atomSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.requiredConfigurationWeight_map_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.required_booFiniteSetWindow_eq_atomSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasBooFiniteSetGenerating_iff_requiredCorrelations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.paperPlancherelMaya_toMeasure_of_requiredCorrelations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.localFlipVacuum_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelDefectWindow_eq_bessel_of_finiteDimensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasBooFiniteSetGenerating_iff_finiteDimensionalLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasPaperBesselFiniteDimensionalLaws_iff_toMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasBooFiniteSetGenerating_iff_toMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasBooFiniteSetRequiredCorrelations_iff_toMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.hasPaperBesselFiniteDimensionalLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.paperPlancherelMaya_toMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.paperBooWindowPMF_eq_besselDefectWindowPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.paperBooDefectPMF_eq_booCountableLEnsemble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.hasSum_booGlobalMinorWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.exists_mayaDefectSites_eq_of_filter_card_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tendsto_booFiniteWindowKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.booGlobalGenerating_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.booGlobalMixedWeight_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.optionPDerivIter_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblF5_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblF2_support_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblF4_support_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.eval_bblF2_zeroOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.eval_bblF4_zeroOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblF5_stable_of_positive_masses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.configurationPolynomial_support_degree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.homogeneousMass_configurationPolynomial_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblF5_configurationPolynomial_adjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblWeightedAdjacentStability_of_strongRayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.adjacentRankCover_of_original_strongRayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.stableOptionHomogenization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.optionHomogenization_eq_ordinaryHomogenization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblWeightedAdjacentStability_of_strongRayleigh_optionPDerivIter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.adjacentRankCover_of_original_strongRayleigh_optionPDerivIter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RealRooted.MvRealStable.ordinaryHomogenization_of_totalDegree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RealRooted.MvRealStable.ordinaryHomogenization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealRooted.MvRealStable.homogeneousComponent_totalDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealRooted.MvPolynomial.HyperbolicAt.of_joinedIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.exists_eval_eq_zero_of_tendstoUniformlyOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.strongRayleighRealPolynomial_of_tendstoLocallyUniformlyOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.tendsto_optionLeading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.strongRayleighRealPolynomial_optionLeading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.optionSlice_degree_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.strongRayleighRealPolynomial_pderiv_none_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.strongRayleighRealPolynomial_of_rename_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase6.strongRayleighRealPolynomial_pderiv_none_of_ne_zero_arbitrary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.stableOptionPDerivIter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblWeightedAdjacentStability_of_strongRayleigh_of_homogenization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.adjacentRankCover_of_original_strongRayleigh_of_homogenization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.bblWeightedAdjacentStability_of_strongRayleigh_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase20.adjacentRankCover_of_original_strongRayleigh_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.besselProjectionX_diag_eq_besselMeanProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.summable_cumulative_besselMeanProfile_sub_arcsineProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_sum_besselProjectionX_sub_smoothedArcsine_Ico_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.mayaWindowGood_of_besselAllIntervalGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_allMaya_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_mayaWindowBadAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.sideLengths_le_of_paperExteriorGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_paperExteriorGood_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_rankedGoodEvent_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.hasSum_poissonWeight_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_rankedLowRankAt_le_ten_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.goodEventRadius_le_sq_div_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.log_cube_div_three_le_besselEdgeExponent_at_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_mayaWindowBadAt_goodHeight_le_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.exists_mul_pow_mul_exp_neg_log_cube_le_inv_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.tsum_paperExteriorDefect_eq_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.besselProjectionX_diag_le_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.tsum_positiveBesselDefectTail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.tsum_paperExteriorDefect_goodEvent_le_log_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.exists_paperExteriorDefect_goodEvent_le_inv_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.exists_rankedGoodEvent_compl_le_inv_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.exists_rankedGoodEvent_compl_diagonal_le_inv_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.summable_rankedGoodEvent_compl_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_integral_rankedPaperMayaEnergy_sub_clippedReference_le_final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_paperEnergyBadAt_le_of_clipped_concentration_final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.bblF5_configurationPolynomial_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.strongRayleighRealPolynomial_normalizedRankPolynomialOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.strongRayleighRealPolynomial_cardConditionPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.weightPinning_cylinderWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.negativeAssociation_of_weightPinning_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.conditionalNegativeAssociation_of_strongRayleigh_fixedRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.rankConditionalCNA_of_strongRayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.Phase23.measureReal_largeDeviation_le_three_mul_exp_of_strongRayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.strongRayleighRealPolynomial_besselWindowPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.rankConditionalCNA_besselWindowPMF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.adjacentRankCover_besselWindowPMF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselWindow_measureReal_largeDeviation_le_three_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.summable_natCast_pow_mul_besselJ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_intCast_pow_mul_besselJZ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_intCast_cube_mul_besselJZ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.pmf_toMeasure_eq_sum_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_of_summable_pmf_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_intCast_pow_besselSquarePMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselPairMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselPairDifference' does not depend on any axioms
+'LargestTypicalDegrees.integrable_besselPairDifference_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_besselPairDifference_abs_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_besselPairDifference_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselJ_zero_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.poissonArgument_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_exp_besselPairDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_exp_besselPairDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_cos_besselPairDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.nearLogCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.nearLogCosineKernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_nearLogCosineKernel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.continuous_nearLogCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.cutoffLogCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_cos_sub_one_div_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_cutoffLogCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.cutoffLogDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.cutoffLogCosineKernel_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_cutoffLogDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_cutoffLogCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.logCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.logCosineConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.logCosineKernel_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logCosineKernel_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_logCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.logCosineL1Base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.logCosineL1Majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_two_div_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_two_div_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logCosineL1Base_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logCosineL1Base_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_logCosineL1Base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logCosineL1Base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logCosineL1Correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_logCosineL1Correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_logCosineL1Majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logCosineL1Majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.measurable_cutoffLogCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_cutoffLogCosineKernel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_norm_cutoffLogCosineKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_norm_cutoffLogCosineKernel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_norm_logCosineKernel_eq_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_norm_logCosineKernel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_norm_cutoffLogDifference_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_norm_cutoffLogCosineKernel_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_norm_logCosineKernel_le_universal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integrable_logSecond_besselPairDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_norm_logCosineKernel_intCast_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.measurable_logCosineKernel_uncurry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.measurable_besselPair_logCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_besselPair_logCosineKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLogCharacteristicMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_cos_besselPairDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLogCharacteristicMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_logSecond_besselPairDifference_eq_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselAbsCharacteristicMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.measurable_besselPair_cosKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_besselPair_cosKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselAbsCharacteristicMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_abs_besselPairDifference_eq_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.referenceCirclePairMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.referenceCircleDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_circleCos_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.circleCosDiffAbs_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_referenceCircleDifference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.referenceCircleDifference_abs_moment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.referenceCircleDifference_second_moment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.referenceCircleDifference_cos_characteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.referenceAbsCharacteristicMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.referenceAbsCharacteristicMoment_eq_pairAngleAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.referenceAbsCharacteristicMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_referenceCircleDifference_cosKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.continuousDiffAbsMoment_eq_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.referenceLogCharacteristicMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.referenceLogCharacteristicMoment_eq_pairAngleAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.referenceCircleDifference_logSecond_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.referenceLogCharacteristicMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_referenceCircleDifference_logCosineKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.continuousDiffLogSecondMoment_eq_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.characteristicSquareDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.characteristicAbsError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.characteristicLogError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.characteristicAbsMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.characteristicLogMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_two_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_two_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_indicator_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_characteristicAbsMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrable_characteristicLogMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_characteristicAbsMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_characteristicLogMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_characteristicSquareDifference_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.characteristicSquareDifference_le_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.characteristicSquareDifference_le_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.characteristicAbsError_le_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.characteristicLogError_le_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.measurable_characteristicSquareDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integrableOn_characteristicAbsError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integrableOn_characteristicLogError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_characteristicAbsError_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_characteristicLogError_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselAbsCharacteristicMoment_sub_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselLogCharacteristicMoment_sub_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_besselAbsCharacteristicMoment_sub_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.norm_besselLogCharacteristicMoment_sub_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integrableOn_besselAbsCharacteristicMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integrableOn_referenceAbsCharacteristicMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integrableOn_besselLogCharacteristicMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integrableOn_referenceLogCharacteristicMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_integral_besselPairDifference_sub_continuousDiffAbsMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_integral_logSecond_besselPairDifference_sub_continuousDiffLogSecondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.isBigO_besselPairDifference_abs_sub_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.isBigO_besselPairDifference_logSecond_sub_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselNonCorrelationMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_besselSquareSecondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_besselPairFirst_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_besselPairFirst_sq_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.log_add_two_le_log_four_mul_add_sq_div_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integrable_tentError_besselPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_tentReferenceMain_besselPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_tentError_le_besselPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselNonCorrelationMean_eq_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselNonCorrelationMean_sub_reference_main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.abs_besselNonCorrelationMean_sub_reference_main_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselNonCorrelationMean_sub_sineEntropyConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.periodIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_eq_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_cos_linear_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.sin_int_mul_neg_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.integral_cos_int_mul_cos_int_mul_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.integral_cos_int_mul_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_cos_int_mul_cos_int_mul_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.periodIntegral_cos_int_mul_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_cos_int_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLagCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.BesselCorrelationFourierInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.lagWeightedTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_lagWeightedTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.continuous_besselT0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.exists_besselT0_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.absSineFourierCoeff_eq_periodIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_absSine_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_add_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_norm_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_t0Leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLagCorrelationSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_tsum_of_summable_integral_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.BesselCorrelationSummabilityInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.periodIntegral_lagWeightedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLagCorrelationSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.abs_besselLagCorrelationSum_sub_leading_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.sum_range_sq_mul_besselLagCorrelation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.summable_sq_mul_besselLagCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_sq_mul_besselLagCorrelation_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.besselProjectionX_negOne_eq_zero_sq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.one_half_le_besselProjectionX_negOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.totalCountMean_besselWindow_le_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.one_half_le_totalCountMean_besselWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.totalCountMean_besselWindow_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselWindow_measureReal_abs_sub_integral_lt_le_six_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.localMayaPerturbation_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_finiteClippedFunctional_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.abs_finiteClippedFunctional_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.localClippedFunctional_restrict_allMaya' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureMap_restrict_allMaya' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_clippedConcentrationBad_le_six_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.paper_bernstein_exponent_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_clippedConcentrationBad_paperScale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.clippedReferenceBound_paperScale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.goodEventLogError_paperScale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.energyMeanTransferError_paperScale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.paper_halfWindow_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.measureReal_paperEnergyBadAt_le_at_meanError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.exists_paperEnergyBadAt_le_final_at_meanError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.exists_paper_poissonized_energy_bound_of_meanError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.standardTableauEntropyTail_of_paperMeanError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.almostSurePlancherelEntropy_of_paperMeanError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.canonicalMainInputs_of_paperMeanError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.kronecker_asymptotic_of_paperMeanError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.summable_mul_of_summable_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_mul_le_tsum_mul_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_besselJZ_sq_mul_sq_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_besselJZ_sq_mul_sq_shift_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLagWronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselProjection_lag_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_besselLagWronskian_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_besselLagWronskian_sq_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_besselLagCorrelationTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLagCorrelation_eq_mul_tsum_wronskian_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselLagCorrelation_nonneg_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselLagCorrelation_le_four_mul_div_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.log_natCast_succ_div_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_log_natCast_succ_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_besselLagCorrelation_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselCorrelationSummabilityInput_of_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.exists_besselMeanFromCorrelation_sub_entropy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselMeanFromCorrelation_sub_entropy_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselInfinite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.besselInfinite_particleHole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.summable_besselLagCorrelation_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tsum_besselMeanProfile_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_besselMeanProfile_lag_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.two_tsum_log_mul_besselMeanProfile_lag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.summable_log_mul_besselMeanProfile_lag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.mayaLogEnergy_eq_boolLagInteraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.integral_boolLagInteraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.integral_rankedPaperMayaEnergy_eq_besselMeanFromCorrelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.PlancherelMaya.exists_integral_rankedPaperMayaEnergy_sub_entropy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tsum_besselJZ_mul_shift_mul_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselConjugateKernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.norm_besselConjugateKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselShiftOperator_mul_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselShiftOperator_neg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.adjoint_besselShiftOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.isometry_besselShiftOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.adjoint_lpPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.adjoint_lpNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_bessel_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_negative_besselProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselProjectionOperator_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.besselPhaseOperator_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.two_mul_tsum_one_sub_cos_mul_besselLagCorrelation_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.two_mul_tsum_one_sub_cos_mul_besselLagCorrelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.besselCorrelationFourierInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_entrySq_of_unitary_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.summable_besselConjugatedCommutator_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.tsum_besselConjugatedCommutator_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.summable_besselLagEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.tsum_besselLagFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.exists_paperMeanErrorBound_of_fourier_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.paperMeanConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.paperMeanConst_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.paperMeanErrorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.paper_standardTableauEntropyTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.paper_almost_sure_plancherel_entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.Concentration.paper_canonicalMainInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LargestTypicalDegrees.paper_maximal_degrees_and_sturmian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargestTypicalDegrees.Concentration.paper_kronecker_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
